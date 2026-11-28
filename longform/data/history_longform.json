@@ -1141,5 +1141,22 @@
     "videoUrl": "https://youtube.com/watch?v=abtVfJbgM8k",
     "publishAt": "2026-11-28T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-11-28T21:12:26.462Z",
+    "title": "The $1,000,000 Discord Tribunal: Who Ate The Golden Emoji? ⚖️ (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga stumbles upon a server-wide alert from MrBeast about a missing $1,000,000 Golden Emoji.",
+      "centralSituation": "A frantic search and investigation begin, culminating in an absurd Discord tribunal to find the culprit.",
+      "conflict": "The server's most treasured digital artifact is gone, and accusations fly as the crew tries to secure the massive reward.",
+      "climax": "During the trial, an outrageous piece of evidence points directly to an unexpected suspect, changing the course of justice.",
+      "payoff": "The truth behind the Golden Emoji's disappearance is revealed, leading to a hilariously chaotic resolution and a very confused MrBeast."
+    },
+    "scenes": 4,
+    "totalMessages": 44,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_longform_1795900346463.png",
+    "durationSeconds": 134.2,
+    "videoUrl": "https://youtube.com/watch?v=_i22JfPtWh8",
+    "videoFile": "longform_1795900346463.mp4"
   }
 ]
