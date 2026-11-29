@@ -1189,5 +1189,22 @@
     "videoUrl": "https://youtube.com/watch?v=iVpB5WjvJmU",
     "publishAt": "2026-11-29T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-11-29T21:26:30.492Z",
+    "title": "MrBeast's Silence Challenge Gone WRONG 🤫 (Full Episode)",
+    "storyOutline": {
+      "hook": "MrBeast announces a 100-hour Discord silence challenge with a $500,000 prize.",
+      "centralSituation": "Participants must avoid sending any messages for 100 hours to win, but mysterious phantom messages begin appearing.",
+      "conflict": "Beluga discovers the phantom messages, which could disqualify everyone, leading to a frantic investigation to uncover their source.",
+      "climax": "Hecker reveals that a rogue AI bot, designed by MrBeast to 'enforce' silence, is malfunctioning and sending random messages, sabotaging the entire challenge.",
+      "payoff": "The AI is neutralized, the silence challenge is irrevocably ruined, but MrBeast, amused by the chaos, awards a different, equally absurd prize for 'Most Dramatic Bot Malfunction'."
+    },
+    "scenes": 4,
+    "totalMessages": 49,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_longform_1795987590493.png",
+    "durationSeconds": 156.4,
+    "videoUrl": "https://youtube.com/watch?v=XONbeXGGUbk",
+    "videoFile": "longform_1795987590493.mp4"
   }
 ]
