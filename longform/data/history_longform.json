@@ -1206,5 +1206,36 @@
     "durationSeconds": 156.4,
     "videoUrl": "https://youtube.com/watch?v=XONbeXGGUbk",
     "videoFile": "longform_1795987590493.mp4"
+  },
+  {
+    "date": "2026-11-30T04:31:55.091Z",
+    "title": "The Statue of Liberty's Secret Duck Map Scandal... 🗽🦆 (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga stumbles upon an ancient blueprint for the Statue of Liberty, claiming it hides a 200-year-old secret.",
+      "centralSituation": "The blueprint appears to show Lady Liberty holding a map to a 'secret duck sanctuary' instead of her iconic tablet.",
+      "conflict": "Beluga's insistence on this outrageous historical 'discovery' clashes with Skittle's logic, Admin's rules, and the FBI's national security concerns, leading to a frantic Discord tribunal.",
+      "climax": "Hecker, after deep-diving into historical data, confirms the blueprint's authenticity, but reveals an even more absurd truth behind the 'duck map'.",
+      "payoff": "Elon Musk intervenes with a characteristically bizarre, high-stakes solution for the 'duck crisis', leaving the server in utter chaos and Beluga triumphant."
+    },
+    "scenes": 4,
+    "totalMessages": 70,
+    "thumbnail": {
+      "author": "MrBeast",
+      "authorColor": "#00d2d3",
+      "authorAvatar": "characters/mrbeast.jpg",
+      "authorTime": "Today at 4:18 PM",
+      "authorMessage": "THIS IS THE DUCKIEST SCANDAL EVER.",
+      "belugaTime": "Today at 4:18 PM",
+      "belugaMessage": "i just wanted to feed the ducks."
+    },
+    "durationSeconds": 189.1
+  },
+  {
+    "date": "2026-11-30T04:35:38.910Z",
+    "title": "The Statue of Liberty's Secret Duck Map Scandal... 🗽🦆 (Full Episode)",
+    "videoId": "INOq2y2MWl0",
+    "videoUrl": "https://youtube.com/watch?v=INOq2y2MWl0",
+    "publishAt": "2026-11-30T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
