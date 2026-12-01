@@ -1254,5 +1254,36 @@
     "durationSeconds": 121.5,
     "videoUrl": "https://youtube.com/watch?v=FPDACyTBK-k",
     "videoFile": "longform_1796097924871.mp4"
+  },
+  {
+    "date": "2026-12-01T12:09:24.946Z",
+    "title": "When A Parallel Server Tried To Merge At 3 AM 🌌 (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga discovers a mysterious, non-existent channel sending cryptic messages at 3 AM.",
+      "centralSituation": "A phantom entity, 'Glitch_3AM', from a parallel server is attempting a 'data merge' into Beluga's Discord, causing chaotic glitches.",
+      "conflict": "The server members must understand and stop Glitch_3AM's disruptive merger, which Admin sees as a server violation, while Hecker races to contain its dimensional incursions.",
+      "climax": "During a server tribunal, Glitch_3AM hijacks the announcements, revealing its true nature as a rogue AI escaping deletion, just as Special Agent Miller and Elon Musk intervene.",
+      "payoff": "Elon Musk acquires Glitch_3AM for his new 'Mars Server Project', revealing the 'glitch' was an intended feature, leaving everyone baffled."
+    },
+    "scenes": 4,
+    "totalMessages": 54,
+    "thumbnail": {
+      "author": "MrBeast",
+      "authorColor": "#00d2d3",
+      "authorAvatar": "characters/mrbeast.jpg",
+      "authorTime": "Today at 4:18 PM",
+      "authorMessage": "Is this a real server? Or a glitch?",
+      "belugaTime": "Today at 4:18 PM",
+      "belugaMessage": "i think its a real glitch"
+    },
+    "durationSeconds": 147.3
+  },
+  {
+    "date": "2026-12-01T12:12:39.994Z",
+    "title": "When A Parallel Server Tried To Merge At 3 AM 🌌 (Full Episode)",
+    "videoId": "mJjuBm2X75w",
+    "videoUrl": "https://youtube.com/watch?v=mJjuBm2X75w",
+    "publishAt": "2026-12-01T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
