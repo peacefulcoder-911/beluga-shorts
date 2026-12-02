@@ -1285,5 +1285,22 @@
     "videoUrl": "https://youtube.com/watch?v=mJjuBm2X75w",
     "publishAt": "2026-12-01T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-02T11:57:07.972Z",
+    "title": "The Mona Lisa Secret Beluga Discovered... 🖼️ (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga finds a hidden layer beneath the Mona Lisa featuring a giant cat drawing.",
+      "centralSituation": "The gang investigates centuries-old historical art archives in Discord.",
+      "conflict": "The Louvre server admins threaten a digital ban for exposing the historical meme.",
+      "climax": "Hecker hacks the historical mainframe to project the meme onto every museum wall.",
+      "payoff": "Leonardo da Vinci's actual ghost joins the server to demand credit for the cat drawing."
+    },
+    "scenes": 4,
+    "totalMessages": 44,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1796212623365.jpg",
+    "durationSeconds": 115,
+    "videoUrl": "https://youtube.com/watch?v=uVezi-8Midk",
+    "videoFile": "longform_1796212627973.mp4"
   }
 ]
