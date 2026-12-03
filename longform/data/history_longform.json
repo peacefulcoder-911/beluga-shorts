@@ -1302,5 +1302,22 @@
     "durationSeconds": 115,
     "videoUrl": "https://youtube.com/watch?v=uVezi-8Midk",
     "videoFile": "longform_1796212627973.mp4"
+  },
+  {
+    "date": "2026-12-03T16:01:00.349Z",
+    "title": "The $1,000,000 Discord Tribunal: Who Stole The Catnip? ⚖️ (Full Episode)",
+    "storyOutline": {
+      "hook": "MrBeast drops a $1,000,000 reward into the server for whoever solves the mysterious theft of the legendary 24-karat catnip stash.",
+      "centralSituation": "The entire server descends into chaos as an emergency voice tribunal is convened to judge the suspects.",
+      "conflict": "Pablo confesses to absurd crimes while Beluga takes the accusations way too literally, leading to total gridlock.",
+      "climax": "Hecker hacks the tribunal mainframe and reveals shocking visual proof implicating an unexpected culprit.",
+      "payoff": "MrBeast awards the prize money to the catnip thief by accident, causing instant server meltdown."
+    },
+    "scenes": 4,
+    "totalMessages": 40,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1796313654869.jpg",
+    "durationSeconds": 114.7,
+    "videoUrl": "https://youtube.com/watch?v=iQFojc9q7WQ",
+    "videoFile": "longform_1796313660350.mp4"
   }
 ]
