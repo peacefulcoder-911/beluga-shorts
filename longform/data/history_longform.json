@@ -1350,5 +1350,36 @@
     "videoUrl": "https://youtube.com/watch?v=S-aLCYfvkho",
     "publishAt": "2026-12-04T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-04T11:45:10.544Z",
+    "title": "Trading A Single Discord Potato Until I Buy SpaceX 🥔🚀 (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga accepts MrBeast's 100-hour extreme trading challenge using a single unpeeled potato.",
+      "centralSituation": "The gang trades the potato across various servers until it reaches Elon Musk's private server.",
+      "conflict": "Elon Musk offers to buy the server, but accidentally rewrites the chat rules using quantum crypto algorithms.",
+      "climax": "Hecker attempts to override Elon's neural link while Pablo eats the server mainframe's primary hard drive.",
+      "payoff": "MrBeast awards the $500,000 prize directly to a sentient potato wearing a top hat."
+    },
+    "scenes": 4,
+    "totalMessages": 60,
+    "thumbnail": {
+      "author": "MrBeast",
+      "authorColor": "#ff4757",
+      "authorAvatar": "characters/mrbeast.jpg",
+      "authorTime": "Today at 3:12 PM",
+      "authorMessage": "I AM GIVING AWAY $500,000 TO WHOEVER TRADES THIS POTATO HIGHEST!",
+      "belugaTime": "Today at 3:13 PM",
+      "belugaMessage": "i only have half a french fry"
+    },
+    "durationSeconds": 160
+  },
+  {
+    "date": "2026-12-04T11:49:22.614Z",
+    "title": "Trading A Single Discord Potato Until I Buy SpaceX 🥔🚀 (Full Episode)",
+    "videoId": "ieyvHp0Aq54",
+    "videoUrl": "https://youtube.com/watch?v=ieyvHp0Aq54",
+    "publishAt": "2026-12-04T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
