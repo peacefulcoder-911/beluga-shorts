@@ -1429,5 +1429,22 @@
     "videoUrl": "https://youtube.com/watch?v=P1bkpNmJXDE",
     "publishAt": "2026-12-05T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-05T21:25:11.492Z",
+    "title": "Trading A Single Discord Potato Until I Buy SpaceX 🥔🚀 (Full Episode)",
+    "storyOutline": {
+      "hook": "MrBeast drops into #general to start the ultimate 100-hour extreme trading challenge using only a single digital potato.",
+      "centralSituation": "Beluga trades the potato for increasingly absurd server assets while Skittle begs him to stop.",
+      "conflict": "The potato trade accidentally acquires Elon Musk's private satellite network control room.",
+      "climax": "Elon Musk enters the voice channel to negotiate the return of his rocket system.",
+      "payoff": "Beluga trades SpaceX back for a slightly bigger potato."
+    },
+    "scenes": 4,
+    "totalMessages": 47,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1796505906878.jpg",
+    "durationSeconds": 120.7,
+    "videoUrl": "https://youtube.com/watch?v=QlCG_-P7Ib0",
+    "videoFile": "longform_1796505911494.mp4"
   }
 ]
