@@ -90932,5 +90932,307 @@
     ],
     "durationSeconds": 48.833333333333336,
     "videoUrl": "https://youtube.com/watch?v=cAHUgSw1gc8"
+  },
+  {
+    "date": "2026-12-06T22:25:57.913Z",
+    "title": "The Duolingo Owl Infiltrated Discord At 3 AM (Part 57) 💀",
+    "archetype": "trending_internet_culture",
+    "trendingTopic": "duolingo_owl_threat",
+    "category": "internet_culture",
+    "headline": "Duolingo Owl Unhinged Push Notifications Spark Worldwide Memes",
+    "hookHeadline": "THE DUOLINGO OWL IS INSIDE OUR DISCORD SERVER 💀",
+    "storyOutline": {
+      "hook": "Beluga forgets his legendary Spanish streak and instantly pays the ultimate digital price.",
+      "centralSituation": "Beluga breaks his 350-day Spanish streak, and Duo the Owl immediately joins general chat with administrator permissions.",
+      "characterMotivations": {
+        "Beluga": "Wants to casually ignore a push notification",
+        "Skittle": "Panics at the sight of unblinking neon green feathers",
+        "Duo The Owl": "Enforces language retention through absolute digital tyranny"
+      },
+      "conflict": "The Duolingo Owl has hijacked the Discord server and seized root access.",
+      "escalationStages": [
+        "Duo replaces all English letters in the chat with Spanish subjunctive verbs.",
+        "Pablo is thrilled and starts singing salsa, while Hecker gets locked in a digital Spanish conjugation chamber.",
+        "Skittle tries to use Google Translate, but Duo revokes Skittle's internet license."
+      ],
+      "climax": "Duo announces that Beluga's family will only be returned once Beluga conjugates haber in 14 different tenses.",
+      "payoff": "Beluga replies with absolute deadpan feline confusion about the location of the library."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "THE DUOLINGO OWL IS INSIDE OUR DISCORD SERVER 💀",
+      "hookThumbnailUrl": "trending/trending_duolingo_owl.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "Duo The Owl",
+    "attachment": "attachments/duolingo_streak_alert.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Beluga",
+        "content": "i skipped my spanish lesson today it is not a big deal",
+        "time": "Today at 3:01 AM",
+        "audioCues": [
+          {
+            "id": "cue-1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_duolingo_owl.jpg",
+        "hookHeadline": "THE DUOLINGO OWL IS INSIDE OUR DISCORD SERVER 💀"
+      },
+      {
+        "id": 2,
+        "author": "Skittle",
+        "content": "beluga WHAT DID YOU DO",
+        "time": "Today at 3:02 AM",
+        "audioCues": [
+          {
+            "id": "cue-2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "Hecker",
+        "content": "my ping just jumped to nine thousandms",
+        "time": "Today at 3:02 AM",
+        "audioCues": [
+          {
+            "id": "cue-3",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 4,
+        "author": "Admin Lester",
+        "content": "WHO GAVE ADMIN PERMISSIONS TO A GREEN BIRD",
+        "time": "Today at 3:02 AM",
+        "audioCues": [
+          {
+            "id": "cue-4",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 5,
+        "author": "Duo The Owl",
+        "content": "Spanish or vanish, Beluga. Your streak is zero.",
+        "time": "Today at 3:03 AM",
+        "audioCues": [
+          {
+            "id": "cue-5",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 18,
+        "systemAlert": "SERVER ROOT OVERRIDDEN BY DUOLINGO",
+        "avatarUrl": "characters/duo_owl.jpg"
+      },
+      {
+        "id": 6,
+        "author": "Beluga",
+        "content": "hello mr owl sir i can explain",
+        "time": "Today at 3:03 AM",
+        "audioCues": [
+          {
+            "id": "cue-6",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 7,
+        "author": "Duo The Owl",
+        "content": "SILENCIO. All English letters are now subjunctive verbs.",
+        "time": "Today at 3:04 AM",
+        "audioCues": [
+          {
+            "id": "cue-7",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/duo_owl.jpg"
+      },
+      {
+        "id": 8,
+        "author": "Beluga",
+        "content": "hable hable hable hablais",
+        "time": "Today at 3:04 AM",
+        "audioCues": [
+          {
+            "id": "cue-8",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 9,
+        "author": "Pablo",
+        "content": "OLES OLES MARACAS INTENSIFY",
+        "time": "Today at 3:05 AM",
+        "audioCues": [
+          {
+            "id": "cue-9",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 10,
+        "author": "Hecker",
+        "content": "i am locked inside a giant neon green tortilla help",
+        "time": "Today at 3:05 AM",
+        "audioCues": [
+          {
+            "id": "cue-10",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 11,
+        "author": "Duo The Owl",
+        "content": "No escape. The reminder bell tolls for thee.",
+        "time": "Today at 3:06 AM",
+        "audioCues": [
+          {
+            "id": "cue-11",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/duo_owl.jpg"
+      },
+      {
+        "id": 12,
+        "author": "Skittle",
+        "content": "let me just check google translate real quick to fix this",
+        "time": "Today at 3:06 AM",
+        "audioCues": [
+          {
+            "id": "cue-12",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 13,
+        "author": "Duo The Owl",
+        "content": "INTERNET LICENSE REVOKED. USE DUOLINGO MAX INSTEAD.",
+        "time": "Today at 3:07 AM",
+        "audioCues": [
+          {
+            "id": "cue-13",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "SKITTLE INTERNET CONNECTION TERMINATED",
+        "avatarUrl": "characters/duo_owl.jpg"
+      },
+      {
+        "id": 14,
+        "author": "Beluga",
+        "content": "why is my phone buzzing like this",
+        "time": "Today at 3:07 AM",
+        "audioCues": [
+          {
+            "id": "cue-14",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 15,
+        "author": "Duo The Owl",
+        "content": "Your family is currently locked in my basement until you conjugate haber.",
+        "time": "Today at 3:08 AM",
+        "audioCues": [
+          {
+            "id": "cue-15",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": true,
+        "typingFrames": 20,
+        "systemAlert": "MAXIMUM SECURITY SPANISH PROTOCOL",
+        "avatarUrl": "characters/duo_owl.jpg",
+        "attachmentUrl": "attachments/duolingo_streak_alert.jpg"
+      },
+      {
+        "id": 16,
+        "author": "Beluga",
+        "content": "donde esta la biblioteca senor owl i am literally a cat",
+        "time": "Today at 3:08 AM",
+        "audioCues": [
+          {
+            "id": "cue-16",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      }
+    ],
+    "durationSeconds": 45.93333333333333,
+    "videoUrl": "https://youtube.com/watch?v=V0IDDbzvOLY"
   }
 ]
