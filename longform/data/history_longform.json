@@ -1494,5 +1494,36 @@
     "durationSeconds": 132.4,
     "videoUrl": "https://youtube.com/watch?v=8MOcFi1r314",
     "videoFile": "longform_1796592403795.mp4"
+  },
+  {
+    "date": "2026-12-07T04:31:24.836Z",
+    "title": "When An Entity Joined Voice Chat At 3 AM... 👁️ (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga investigates a mysterious 3 AM voice channel that isn't supposed to exist.",
+      "centralSituation": "An unknown entity broadcasting from the year 3030 connects to the server voice channel.",
+      "conflict": "The entity demands control of the server's Wi-Fi to power its time machine.",
+      "climax": "Elon Musk arrives to purchase the time machine for Dogecoin.",
+      "payoff": "Beluga accidentally deletes the timeline by clicking a nitro boost button."
+    },
+    "scenes": 4,
+    "totalMessages": 51,
+    "thumbnail": {
+      "author": "Elon Musk",
+      "authorColor": "#757575",
+      "authorAvatar": "characters/elon.jpg",
+      "authorTime": "Today at 3:03 AM",
+      "authorMessage": "Concerning. Looking into this.",
+      "belugaTime": "Today at 3:04 AM",
+      "belugaMessage": "is twitter free now"
+    },
+    "durationSeconds": 123
+  },
+  {
+    "date": "2026-12-07T04:34:03.585Z",
+    "title": "When An Entity Joined Voice Chat At 3 AM... 👁️ (Full Episode)",
+    "videoId": "6aEFQBKh0IQ",
+    "videoUrl": "https://youtube.com/watch?v=6aEFQBKh0IQ",
+    "publishAt": "2026-12-07T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
