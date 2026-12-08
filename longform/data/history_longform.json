@@ -1525,5 +1525,22 @@
     "videoUrl": "https://youtube.com/watch?v=6aEFQBKh0IQ",
     "publishAt": "2026-12-07T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-08T03:07:14.026Z",
+    "title": "The Statue of Liberty Secret Map Scandal... 🗽 (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga finds a weird blueprint tucked inside a historical textbook.",
+      "centralSituation": "The gang examines the Statue of Liberty's hidden blueprints and discovers it was actually built over a giant ancient arcade machine.",
+      "conflict": "Special Agent Miller and Elon Musk barge into the voice call demanding the blueprints back.",
+      "climax": "Hecker hacks the Statue of Liberty's torch and activates laser defense systems.",
+      "payoff": "The Statue of Liberty literally stands up and walks away into the Atlantic Ocean."
+    },
+    "scenes": 4,
+    "totalMessages": 39,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_longform_1796699234027.png",
+    "durationSeconds": 106.4,
+    "videoUrl": "https://youtube.com/watch?v=TwkN-4iBd0Y",
+    "videoFile": "longform_1796699234027.mp4"
   }
 ]
