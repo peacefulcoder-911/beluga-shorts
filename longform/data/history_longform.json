@@ -1573,5 +1573,22 @@
     "videoUrl": "https://youtube.com/watch?v=0S2T0Ac04tY",
     "publishAt": "2026-12-08T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-09T00:15:13.947Z",
+    "title": "When An Ancient Hologram Opened Room 404... 🌌 (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga clicks on a glowing voice channel named Room 404 at 3 AM.",
+      "centralSituation": "An ancient holographic AI broadcasts coordinates from deep beneath the Discord servers.",
+      "conflict": "The AI starts locking server permissions and threatening to delete #general.",
+      "climax": "Hecker and Elon Musk team up to override the alien protocol before sunrise.",
+      "payoff": "The secret room turns out to be just an old server room playing 2000s vaporwave music."
+    },
+    "scenes": 4,
+    "totalMessages": 56,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1796775309672.jpg",
+    "durationSeconds": 141.1,
+    "videoUrl": "https://youtube.com/watch?v=BgPtTmt_6Rs",
+    "videoFile": "longform_1796775313949.mp4"
   }
 ]
