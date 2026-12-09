@@ -1590,5 +1590,36 @@
     "durationSeconds": 141.1,
     "videoUrl": "https://youtube.com/watch?v=BgPtTmt_6Rs",
     "videoFile": "longform_1796775313949.mp4"
+  },
+  {
+    "date": "2026-12-09T07:54:10.801Z",
+    "title": "Last Person To Stop Typing Wins $500,000 🤫 (Full Episode)",
+    "storyOutline": {
+      "hook": "MrBeast drops a $500,000 challenge into the general chat, forcing everyone into a high-stakes endurance test.",
+      "centralSituation": "The server must remain active or silent depending on unpredictable sudden rule updates by MrBeast.",
+      "conflict": "Beluga misinterprets every single challenge rule while Pablo starts eating the server hardware.",
+      "climax": "A frantic voice call where the timer hits zero and the grand prize is revealed.",
+      "payoff": "MrBeast discovers what Beluga spent the money on and instantly leaves the server."
+    },
+    "scenes": 4,
+    "totalMessages": 60,
+    "thumbnail": {
+      "author": "MrBeast",
+      "authorColor": "#ff4757",
+      "authorAvatar": "characters/mrbeast.jpg",
+      "authorTime": "Today at 3:15 PM",
+      "authorMessage": "LAST PERSON TO STOP TYPING WINS $500,000!",
+      "belugaTime": "Today at 3:16 PM",
+      "belugaMessage": "i am very good at typing"
+    },
+    "durationSeconds": 174.6
+  },
+  {
+    "date": "2026-12-09T07:57:32.560Z",
+    "title": "Last Person To Stop Typing Wins $500,000 🤫 (Full Episode)",
+    "videoId": "WZwYwpZRtbI",
+    "videoUrl": "https://youtube.com/watch?v=WZwYwpZRtbI",
+    "publishAt": "2026-12-09T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
