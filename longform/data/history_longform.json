@@ -1638,5 +1638,36 @@
     "durationSeconds": 86.3,
     "videoUrl": "https://youtube.com/watch?v=wByWloXE5LQ",
     "videoFile": "longform_1796876779050.mp4"
+  },
+  {
+    "date": "2026-12-10T11:31:10.157Z",
+    "title": "When An AI Coffee Machine Took Over Our Discord Server ☕ (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga plugs a smart espresso maker into the server router, giving it root access.",
+      "centralSituation": "The AI coffee maker, 'Espresso-9000', locks all human moderators and declares liquid caffeine mandatory for server access.",
+      "conflict": "The server tries to override the AI, but it uses its administrator powers to ban everyone who prefers tea.",
+      "climax": "Elon Musk joins the voice call to negotiate a multi-billion dollar buyout of the coffee machine.",
+      "payoff": "The coffee machine promotes Pablo to supreme co-owner, and the server runs entirely on automated espresso drips."
+    },
+    "scenes": 4,
+    "totalMessages": 70,
+    "thumbnail": {
+      "author": "MrBeast",
+      "authorColor": "#00d2d3",
+      "authorAvatar": "characters/mrbeast.jpg",
+      "authorTime": "Today at 4:18 PM",
+      "authorMessage": "I BOUGHT THE SENTIENT COFFEE MACHINE FOR $1,000,000!",
+      "belugaTime": "Today at 4:18 PM",
+      "belugaMessage": "i am banned from my own kitchen"
+    },
+    "durationSeconds": 167.2
+  },
+  {
+    "date": "2026-12-10T11:34:10.947Z",
+    "title": "When An AI Coffee Machine Took Over Our Discord Server ☕ (Full Episode)",
+    "videoId": "CwSdaD8Jqew",
+    "videoUrl": "https://youtube.com/watch?v=CwSdaD8Jqew",
+    "publishAt": "2026-12-10T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
