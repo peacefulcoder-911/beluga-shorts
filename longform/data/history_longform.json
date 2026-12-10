@@ -1621,5 +1621,22 @@
     "videoUrl": "https://youtube.com/watch?v=WZwYwpZRtbI",
     "publishAt": "2026-12-09T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-10T04:26:19.049Z",
+    "title": "The $1,000,000 Discord Tribunal of Judge Whiskers ⚖️ (Full Episode)",
+    "storyOutline": {
+      "hook": "MrBeast drops a $1,000,000 reward into the server for the winner of a chaotic Discord courtroom trial.",
+      "centralSituation": "Beluga is accused of illegally replacing every server role with pictures of cheese.",
+      "conflict": "Skittle acts as prosecutor, Hecker builds a quantum defense, and Pablo admits to eating the gavel.",
+      "climax": "MrBeast interrupts the trial with a surprise twist involving Elon Musk and a rocket launch.",
+      "payoff": "The server gets deleted entirely because nobody read the terms of service."
+    },
+    "scenes": 4,
+    "totalMessages": 31,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1796876774339.jpg",
+    "durationSeconds": 86.3,
+    "videoUrl": "https://youtube.com/watch?v=wByWloXE5LQ",
+    "videoFile": "longform_1796876779050.mp4"
   }
 ]
