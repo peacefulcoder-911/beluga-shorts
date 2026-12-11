@@ -98908,5 +98908,304 @@
     ],
     "durationSeconds": 51.166666666666664,
     "videoUrl": "https://youtube.com/watch?v=A0Ypo4DWX0c"
+  },
+  {
+    "date": "2026-12-11T07:44:15.626Z",
+    "title": "Hecker Leaked GTA 6 In General Chat ️ (Part 55) 💀",
+    "archetype": "trending_gaming",
+    "trendingTopic": "gta_6_leak_discord",
+    "category": "gaming",
+    "headline": "Massive GTA 6 Gameplay Build Leaked in Discord Server",
+    "hookHeadline": "BRO JUST LEAKED GTA 6 IN DISCORD GENERAL CHAT 💀",
+    "storyOutline": {
+      "hook": "Hecker casually uploads the forbidden file into general chat.",
+      "centralSituation": "Hecker casually uploads gta6_final_build_real_no_virus.zip into the server general chat, summoning Rockstar Games corporate legal SWAT.",
+      "characterMotivations": {
+        "Beluga": "Wants to play the new game immediately without waiting.",
+        "Skittle": "Panics as the server catches the attention of federal authorities."
+      },
+      "conflict": "The trending event spiraled completely out of hand",
+      "escalationStages": [
+        "Rockstar Legal joins the voice channel threatening everyone with 400 consecutive life sentences.",
+        "Beluga opens the game file, which immediately turns his monitor into a live CCTV feed of a Miami gas station.",
+        "Skittle streams the gameplay on Discord, attracting 5 million FBI agents to the server in 3 seconds."
+      ],
+      "climax": "Hecker reveals the leaked file wasn't actually GTA 6, but 800 gigabytes of Beluga's search history.",
+      "payoff": "Beluga asks if the legal team can wait until he finishes customizing his virtual Honda Civic."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "BRO JUST LEAKED GTA 6 IN DISCORD GENERAL CHAT 💀",
+      "hookThumbnailUrl": "trending/trending_gta_6.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "Rockstar Legal Agent",
+    "attachment": "attachments/gta6_alpha_leak.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Beluga",
+        "content": "guys why is everyone pinging me",
+        "time": "Today at 4:12 PM",
+        "audioCues": [
+          {
+            "id": "cue-1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_gta_6.jpg",
+        "hookHeadline": "BRO JUST LEAKED GTA 6 IN DISCORD GENERAL CHAT 💀"
+      },
+      {
+        "id": 2,
+        "author": "Hecker",
+        "content": "downloading gta6_final_build_real_no_virus.zip",
+        "time": "Today at 4:12 PM",
+        "audioCues": [
+          {
+            "id": "cue-2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 18,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "Skittle",
+        "content": "HECKER STOP",
+        "time": "Today at 4:12 PM",
+        "audioCues": [
+          {
+            "id": "cue-3",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "WARNING: DMCA TAKEDOWN PROTOCOL ENGAGED"
+      },
+      {
+        "id": 4,
+        "author": "Hecker",
+        "content": "too late. sending to general chat.",
+        "time": "Today at 4:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-4",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 5,
+        "author": "Admin Lester",
+        "content": "RULE 4: NO UNLICENSED MULTIMEDIA BUILDS IN #GENERAL",
+        "time": "Today at 4:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-5",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 6,
+        "author": "Beluga",
+        "content": "i am opening the zip file right now",
+        "time": "Today at 4:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-6",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 7,
+        "author": "Skittle",
+        "content": "BELUGA NO",
+        "time": "Today at 4:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-7",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 8,
+        "author": "Rockstar Legal Agent",
+        "content": "CEASE ALL OPERATIONS IMMEDIATELY.",
+        "time": "Today at 4:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-8",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/rockstar_legal.jpg"
+      },
+      {
+        "id": 9,
+        "author": "Rockstar Legal Agent",
+        "content": "You are facing 400 consecutive life sentences for copyright infringement.",
+        "time": "Today at 4:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-9",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 20,
+        "systemAlert": "",
+        "avatarUrl": "characters/rockstar_legal.jpg"
+      },
+      {
+        "id": 10,
+        "author": "Rockstar Legal Agent",
+        "content": "Our sniper team is currently zeroed in on your router.",
+        "time": "Today at 4:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-10",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/rockstar_legal.jpg"
+      },
+      {
+        "id": 11,
+        "author": "Beluga",
+        "content": "wait my screen turned into a live CCTV feed of a Miami gas station",
+        "time": "Today at 4:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-11",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 12,
+        "author": "Hecker",
+        "content": "gta6_alpha_screenshot",
+        "time": "Today at 4:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-12",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 13,
+        "author": "Skittle",
+        "content": "WHY ARE 5 MILLION FBI AGENTS JOINING THE VOICE CHANNEL",
+        "time": "Today at 4:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-13",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "attachmentUrl": "attachments/gta6_alpha_leak.jpg"
+      },
+      {
+        "id": 14,
+        "author": "Hecker",
+        "content": "psyche. that wasn't gta 6.",
+        "time": "Today at 4:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-14",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 15,
+        "systemAlert": ""
+      },
+      {
+        "id": 15,
+        "author": "Hecker",
+        "content": "it was 800 gigabytes of beluga's secret search history.",
+        "time": "Today at 4:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-15",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 16,
+        "author": "Beluga",
+        "content": "can the legal team wait until i finish customizing my virtual Honda Civic",
+        "time": "Today at 4:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-16",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      }
+    ],
+    "durationSeconds": 43.233333333333334,
+    "videoUrl": "https://youtube.com/watch?v=H5dfREx7Rvs"
   }
 ]
