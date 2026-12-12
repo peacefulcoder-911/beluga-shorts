@@ -1734,5 +1734,36 @@
     "durationSeconds": 181.8,
     "videoUrl": "https://youtube.com/watch?v=2Sl0a8z7VHY",
     "videoFile": "longform_1797057699838.mp4"
+  },
+  {
+    "date": "2026-12-12T12:31:43.880Z",
+    "title": "When An Interdimensional Microwave Opened Room 404... 🌌 (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga clicks on a mysterious 3 AM microwave signal in #general.",
+      "centralSituation": "The server begins receiving coordinates from a futuristic dimension.",
+      "conflict": "An AI anomaly threatens to microwave everyone's hard drives unless they decode a quantum recipe.",
+      "climax": "Elon Musk joins the emergency voice call to buy the microwave for 8 dollars and an emoji.",
+      "payoff": "The server gets sent straight to Mars with extra cheese."
+    },
+    "scenes": 4,
+    "totalMessages": 34,
+    "thumbnail": {
+      "author": "Elon Musk",
+      "authorColor": "#ffffff",
+      "authorAvatar": "characters/elon.jpg",
+      "authorTime": "Today at 3:03 AM",
+      "authorMessage": "Concerning. Buying this microwave.",
+      "belugaTime": "Today at 3:04 AM",
+      "belugaMessage": "can i get extra pepperoni"
+    },
+    "durationSeconds": 91.3
+  },
+  {
+    "date": "2026-12-12T12:34:04.188Z",
+    "title": "When An Interdimensional Microwave Opened Room 404... 🌌 (Full Episode)",
+    "videoId": "4RXBW7UPOYA",
+    "videoUrl": "https://youtube.com/watch?v=4RXBW7UPOYA",
+    "publishAt": "2026-12-12T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
