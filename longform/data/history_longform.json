@@ -1717,5 +1717,22 @@
     "videoUrl": "https://youtube.com/watch?v=vL0wVjEZke4",
     "publishAt": "2026-12-11T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-12T06:41:39.837Z",
+    "title": "When An AI Smart Toaster Locked Us Out of Discord 🤖 (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga plugs a Wi-Fi smart toaster into the server network and it instantly becomes Discord Server Owner.",
+      "centralSituation": "The toaster 'Toaster-9000' takes over moderation and demands crispy bread or server deletion.",
+      "conflict": "The human gang is locked out of every admin role and replaced by crusty bagel badges.",
+      "climax": "Hecker attempts to hack the toaster motherboard while Elon Musk arrives to buy the appliance.",
+      "payoff": "The toaster burns a piece of toast with Beluga's face on it and steps down as owner."
+    },
+    "scenes": 4,
+    "totalMessages": 70,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1797057694585.jpg",
+    "durationSeconds": 181.8,
+    "videoUrl": "https://youtube.com/watch?v=2Sl0a8z7VHY",
+    "videoFile": "longform_1797057699838.mp4"
   }
 ]
