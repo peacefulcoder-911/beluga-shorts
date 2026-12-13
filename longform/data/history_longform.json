@@ -1765,5 +1765,22 @@
     "videoUrl": "https://youtube.com/watch?v=4RXBW7UPOYA",
     "publishAt": "2026-12-12T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-13T05:20:28.379Z",
+    "title": "The Mona Lisa Fake Hands Scandal... 🖼️ (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga uncovers a historical blueprint proving the Mona Lisa was hiding an early 2000s webcam.",
+      "centralSituation": "The server investigates historical art masterpieces and discovers they are actually ancient gadgets.",
+      "conflict": "Elon Musk enters the server and claims ownership of the historical paintings under corporate patent laws.",
+      "climax": "Hecker hacks the Louvre museum mainframe while Pablo feeds the Mona Lisa digital crackers.",
+      "payoff": "Elon Musk buys the Mona Lisa for eight dollars and renames it 'X-Paint-V2'."
+    },
+    "scenes": 4,
+    "totalMessages": 70,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_longform_1797139228379.png",
+    "durationSeconds": 172.8,
+    "videoUrl": "https://youtube.com/watch?v=pTptX4N9ayk",
+    "videoFile": "longform_1797139228379.mp4"
   }
 ]
