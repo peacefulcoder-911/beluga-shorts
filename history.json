@@ -105740,5 +105740,1262 @@
     ],
     "durationSeconds": 51.43333333333333,
     "videoUrl": "https://youtube.com/watch?v=zOoTqIW4WHA"
+  },
+  {
+    "date": "2026-12-14T10:55:52.146Z",
+    "title": "Asking Elon Musk For $1 Billion (Part 52) 💀",
+    "archetype": "trending_tech_ai",
+    "trendingTopic": "asking_elon_1_billion",
+    "category": "tech_ai",
+    "headline": "Beluga DMs Elon Musk Asking For $1 Billion",
+    "hookHeadline": "BRO ASKED ELON MUSK FOR 1 BILLION DOLLARS 💀",
+    "storyOutline": {
+      "hook": "Beluga DMs Elon Musk on Discord asking for one billion dollars with extreme polite manners.",
+      "centralSituation": "Beluga DMs Elon Musk asking for $1 billion using polite manners. Elon wires the money, but reveals Beluga actually bought Twitter and owes $44 billion.",
+      "characterMotivations": {
+        "Beluga": "Wants one billion dollars to buy digital cat treats",
+        "Skittle": "Warns Beluga that tech billionaires do not care about random cats on Discord",
+        "Elon Musk": "Surprises everyone by actually sending the funds and transferring Twitter ownership"
+      },
+      "conflict": "The trending event spiraled completely out of hand",
+      "escalationStages": [
+        "Skittle mocks Beluga for expecting the richest man on Earth to reply to a talking cat on Discord.",
+        "Beluga shares the verified DM screenshot showing Elon accepted his answer to a riddle.",
+        "A system wire alert triggers for $1,000,000,000 from The Boring Company."
+      ],
+      "climax": "Elon Musk joins the voice call informing Beluga he is now the CEO of Twitter and has to fix the servers.",
+      "payoff": "Beluga asks if he can return Twitter for a Roblox gift card because he doesn't even have hands."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "BRO ASKED ELON MUSK FOR 1 BILLION DOLLARS 💀",
+      "hookThumbnailUrl": "trending/trending_elon_billion.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "Elon Musk",
+    "attachment": "attachments/elon_dm_billion.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Beluga",
+        "content": "hey elon can i please have one billion dollars",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_elon_billion.jpg",
+        "hookHeadline": "BRO ASKED ELON MUSK FOR 1 BILLION DOLLARS 💀"
+      },
+      {
+        "id": 2,
+        "author": "Skittle",
+        "content": "beluga what are you doing",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "sfx-notify-2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "Beluga",
+        "content": "i said please",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "sfx-notify-3",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 4,
+        "author": "Skittle",
+        "content": "He is literally the richest man on earth, he is never opening your DM",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "sfx-notify-4",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 5,
+        "author": "Hecker",
+        "content": "tracing his satellite connection right now",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "sfx-notify-5",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 6,
+        "author": "Beluga",
+        "content": "he replied",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 20,
+        "systemAlert": ""
+      },
+      {
+        "id": 7,
+        "author": "Skittle",
+        "content": "WAIT HE ACTUALLY REPLIED?",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "sfx-notify-7",
+            "type": "notification"
+          },
+          {
+            "id": "sfx-shake-7",
+            "type": "twist_boom",
+            "volume": 0.75
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 8,
+        "author": "Beluga",
+        "content": "he asked me what weighs more a pound of feathers or a pound of steel",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "sfx-notify-8",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 9,
+        "author": "Skittle",
+        "content": "THAT IS THE OLDEST TRICK IN THE BOOK DO NOT FALL FOR IT",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "sfx-notify-9",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 10,
+        "author": "Beluga",
+        "content": "i told him my cat food weighs more",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "sfx-notify-10",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 11,
+        "author": "Admin",
+        "content": "THAT DOES NOT EVEN MAKE SENSE",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "sfx-notify-11",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 12,
+        "author": "Beluga",
+        "content": "he said 'fascinating' and sent a wire transfer",
+        "time": "Today at 3:17 PM",
+        "audioCues": [
+          {
+            "id": "sfx-notify-12",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 13,
+        "author": "Hecker",
+        "content": "DOORS ARE LOCKED. THE BORING COMPANY IS DRILLING UNDER MY HOUSE.",
+        "time": "Today at 3:17 PM",
+        "audioCues": [
+          {
+            "id": "cue-3",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "WIRE TRANSFER RECEIVED: $1,000,000,000"
+      },
+      {
+        "id": 14,
+        "author": "Beluga",
+        "content": "look at this screenshot",
+        "time": "Today at 3:17 PM",
+        "audioCues": [
+          {
+            "id": "cue-4",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 15,
+        "author": "Skittle",
+        "content": "NO WAY THAT IS REAL",
+        "time": "Today at 3:18 PM",
+        "audioCues": [
+          {
+            "id": "sfx-notify-15",
+            "type": "notification"
+          },
+          {
+            "id": "sfx-hit-15",
+            "type": "horror_hit",
+            "volume": 0.7
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "attachmentUrl": "attachments/elon_dm_billion.jpg"
+      },
+      {
+        "id": 16,
+        "author": "Elon Musk",
+        "content": "Congratulations. You now own Twitter.",
+        "time": "Today at 3:18 PM",
+        "audioCues": [
+          {
+            "id": "cue-5",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 15,
+        "systemAlert": "",
+        "avatarUrl": "characters/elon_musk.jpg"
+      },
+      {
+        "id": 17,
+        "author": "Skittle",
+        "content": "ELON MUSK JUST JOINED THE VOICE CHANNEL",
+        "time": "Today at 3:18 PM",
+        "audioCues": [
+          {
+            "id": "sfx-notify-17",
+            "type": "notification"
+          },
+          {
+            "id": "sfx-shake-17",
+            "type": "twist_boom",
+            "volume": 0.75
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 18,
+        "author": "Elon Musk",
+        "content": "By the way, you also owe 44 billion dollars. Fix the servers.",
+        "time": "Today at 3:19 PM",
+        "audioCues": [
+          {
+            "id": "sfx-notify-18",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/elon_musk.jpg"
+      },
+      {
+        "id": 19,
+        "author": "Beluga",
+        "content": "can i return twitter for a roblox gift card instead",
+        "time": "Today at 3:19 PM",
+        "audioCues": [
+          {
+            "id": "cue-6",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 20,
+        "author": "Elon Musk",
+        "content": "Concerning.",
+        "time": "Today at 3:19 PM",
+        "audioCues": [
+          {
+            "id": "sfx-notify-20",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/elon_musk.jpg"
+      }
+    ],
+    "durationSeconds": 54.46666666666667,
+    "videoUrl": "https://youtube.com/watch?v=8vjHjS0b6h8",
+    "publishAt": "2026-12-14T07:30:00.000Z"
+  },
+  {
+    "date": "2026-12-14T10:58:17.469Z",
+    "title": "Hecker Leaked GTA 6 In General Chat ️ (Part 97) 💀",
+    "archetype": "trending_gaming",
+    "trendingTopic": "gta_6_leak_discord",
+    "category": "gaming",
+    "headline": "Massive GTA 6 Gameplay Build Leaked in Discord Server",
+    "hookHeadline": "BRO JUST LEAKED GTA 6 IN DISCORD GENERAL CHAT 💀",
+    "storyOutline": {
+      "hook": "Hecker casually drops a massive zip file into general chat claiming it is the final build of GTA 6.",
+      "centralSituation": "Hecker casually uploads 'gta6_final_build_real_no_virus.zip' into the server general chat, summoning Rockstar Games corporate legal SWAT.",
+      "characterMotivations": {
+        "Beluga": "Wants to play the game and customize a car regardless of the legal risk.",
+        "Skittle": "Terrified of going to federal prison for 400 years."
+      },
+      "conflict": "The Rockstar Legal Agent joins to mass-ban everyone, but the 'leaked game' is actually Beluga's secret search history.",
+      "escalationStages": [
+        "Rockstar Legal joins the voice channel threatening everyone with 400 consecutive life sentences.",
+        "Beluga opens the game file, which immediately turns his monitor into a live CCTV feed of a Miami gas station.",
+        "Skittle streams the gameplay on Discord, attracting 5 million FBI agents to the server in 3 seconds."
+      ],
+      "climax": "Hecker reveals the leaked file wasn't actually GTA 6, but 800 gigabytes of Beluga's search history.",
+      "payoff": "Beluga asks if the legal team can wait until he finishes customizing his virtual Honda Civic."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "BRO JUST LEAKED GTA 6 IN DISCORD GENERAL CHAT 💀",
+      "hookThumbnailUrl": "trending/trending_gta_6.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "Rockstar Legal Agent",
+    "attachment": "attachments/gta6_alpha_leak.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Hecker",
+        "content": "found it.",
+        "time": "Today at 2:00 PM",
+        "audioCues": [
+          {
+            "id": "cue-1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_gta_6.jpg",
+        "hookHeadline": "BRO JUST LEAKED GTA 6 IN DISCORD GENERAL CHAT 💀"
+      },
+      {
+        "id": 2,
+        "author": "Beluga",
+        "content": "found what",
+        "time": "Today at 2:00 PM",
+        "audioCues": [
+          {
+            "id": "cue-2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "Hecker",
+        "content": "gta 6 final build",
+        "time": "Today at 2:01 PM",
+        "audioCues": [
+          {
+            "id": "cue-3",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 4,
+        "author": "Skittle",
+        "content": "HECKER STOP",
+        "time": "Today at 2:01 PM",
+        "audioCues": [
+          {
+            "id": "cue-4",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 5,
+        "author": "Hecker",
+        "content": "uploading gta6_final_build_real_no_virus.zip",
+        "time": "Today at 2:01 PM",
+        "audioCues": [
+          {
+            "id": "cue-5",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 20,
+        "systemAlert": "UPLOADING: 800.5 GB"
+      },
+      {
+        "id": 6,
+        "author": "Skittle",
+        "content": "BRO WE ARE GOING TO JAIL",
+        "time": "Today at 2:02 PM",
+        "audioCues": [
+          {
+            "id": "cue-6",
+            "type": "notification"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 7,
+        "author": "Beluga",
+        "content": "is it free",
+        "time": "Today at 2:02 PM",
+        "audioCues": [
+          {
+            "id": "cue-7",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 8,
+        "author": "Hecker",
+        "content": "done.",
+        "time": "Today at 2:02 PM",
+        "audioCues": [
+          {
+            "id": "cue-8",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 9,
+        "author": "System",
+        "content": "Rockstar Legal Agent joined the channel.",
+        "time": "Today at 2:02 PM",
+        "audioCues": [
+          {
+            "id": "cue-9",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 10,
+        "author": "Rockstar Legal Agent",
+        "content": "CEASE AND DESIST IMMEDIATELY.",
+        "time": "Today at 2:03 PM",
+        "audioCues": [
+          {
+            "id": "cue-10",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/rockstar_legal.jpg"
+      },
+      {
+        "id": 11,
+        "author": "Rockstar Legal Agent",
+        "content": "You are currently in possession of proprietary intellectual property. 400 life sentences have been issued.",
+        "time": "Today at 2:03 PM",
+        "audioCues": [
+          {
+            "id": "cue-11",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 15,
+        "systemAlert": "WARRANT ISSUED BY FEDERAL COURT",
+        "avatarUrl": "characters/rockstar_legal.jpg"
+      },
+      {
+        "id": 12,
+        "author": "Skittle",
+        "content": "I AM DELETING MY ACCOUNT",
+        "time": "Today at 2:03 PM",
+        "audioCues": [
+          {
+            "id": "cue-12",
+            "type": "notification"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 13,
+        "author": "Hecker",
+        "content": "too late, look at this view",
+        "time": "Today at 2:03 PM",
+        "audioCues": [
+          {
+            "id": "cue-13",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 14,
+        "author": "Beluga",
+        "content": "wow the beach is so real",
+        "time": "Today at 2:04 PM",
+        "audioCues": [
+          {
+            "id": "cue-14",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "attachmentUrl": "attachments/gta6_alpha_leak.jpg"
+      },
+      {
+        "id": 15,
+        "author": "Beluga",
+        "content": "i just clicked run.exe",
+        "time": "Today at 2:04 PM",
+        "audioCues": [
+          {
+            "id": "cue-15",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 16,
+        "author": "Skittle",
+        "content": "BELUGA UNPLUG IT NOW",
+        "time": "Today at 2:04 PM",
+        "audioCues": [
+          {
+            "id": "cue-16",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 17,
+        "author": "Beluga",
+        "content": "why is my screen showing a Miami gas station live feed",
+        "time": "Today at 2:04 PM",
+        "audioCues": [
+          {
+            "id": "cue-17",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 18,
+        "author": "Skittle",
+        "content": "THAT IS NOT A GAME THAT IS REAL LIFE",
+        "time": "Today at 2:05 PM",
+        "audioCues": [
+          {
+            "id": "cue-18",
+            "type": "notification"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 19,
+        "author": "Skittle",
+        "content": "I AM SCREEN SHARING THIS TO REDDIT",
+        "time": "Today at 2:05 PM",
+        "audioCues": [
+          {
+            "id": "cue-19",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 20,
+        "author": "Rockstar Legal Agent",
+        "content": "DEPLOYING SWAT TEAM TO YOUR CURRENT COORDINATES.",
+        "time": "Today at 2:05 PM",
+        "audioCues": [
+          {
+            "id": "cue-20",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "5,000,000 FBI AGENTS JOINED",
+        "avatarUrl": "characters/rockstar_legal.jpg"
+      },
+      {
+        "id": 21,
+        "author": "Hecker",
+        "content": "wait.",
+        "time": "Today at 2:06 PM",
+        "audioCues": [
+          {
+            "id": "cue-21",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 22,
+        "author": "Hecker",
+        "content": "i uploaded the wrong zip file.",
+        "time": "Today at 2:06 PM",
+        "audioCues": [
+          {
+            "id": "cue-22",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 25,
+        "systemAlert": ""
+      },
+      {
+        "id": 23,
+        "author": "Beluga",
+        "content": "what",
+        "time": "Today at 2:06 PM",
+        "audioCues": [
+          {
+            "id": "cue-23",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 24,
+        "author": "Hecker",
+        "content": "thats not gta 6 build",
+        "time": "Today at 2:07 PM",
+        "audioCues": [
+          {
+            "id": "cue-24",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 25,
+        "author": "Hecker",
+        "content": "thats 800gb of belugas search history",
+        "time": "Today at 2:07 PM",
+        "audioCues": [
+          {
+            "id": "cue-25",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 26,
+        "author": "Skittle",
+        "content": "EWWWWWWWWWWWW",
+        "time": "Today at 2:07 PM",
+        "audioCues": [
+          {
+            "id": "cue-26",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 27,
+        "author": "Rockstar Legal Agent",
+        "content": "We are withdrawing the charges. We don't want this in our evidence room.",
+        "time": "Today at 2:08 PM",
+        "audioCues": [
+          {
+            "id": "cue-27",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/rockstar_legal.jpg"
+      },
+      {
+        "id": 28,
+        "author": "Rockstar Legal Agent",
+        "content": "Actually, we are calling the FBI for a different reason now.",
+        "time": "Today at 2:08 PM",
+        "audioCues": [
+          {
+            "id": "cue-28",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/rockstar_legal.jpg"
+      },
+      {
+        "id": 29,
+        "author": "Beluga",
+        "content": "can you wait until i finish customizing my honda civic",
+        "time": "Today at 2:09 PM",
+        "audioCues": [
+          {
+            "id": "cue-29",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 30,
+        "author": "Beluga",
+        "content": "the neon lights are almost done",
+        "time": "Today at 2:09 PM",
+        "audioCues": [
+          {
+            "id": "cue-30",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      }
+    ],
+    "durationSeconds": 57.43333333333333,
+    "videoUrl": "https://youtube.com/watch?v=TKS4ZMwsvS8",
+    "publishAt": "2026-12-14T11:30:00.000Z"
+  },
+  {
+    "date": "2026-12-14T11:00:22.524Z",
+    "title": "MrBeast Put Us In A $1,000,000 Discord Call (Part 22) 💀",
+    "archetype": "trending_internet_culture",
+    "trendingTopic": "mrbeast_100_days_discord",
+    "category": "internet_culture",
+    "headline": "MrBeast Announces $1,000,000 Last-To-Leave Discord Challenge",
+    "hookHeadline": "MRBEAST JUST TRAPPED US IN A $1,000,000 DISCORD CALL 💀",
+    "storyOutline": {
+      "hook": "MrBeast joins the voice channel to launch a $1,000,000 last-to-leave Discord challenge.",
+      "centralSituation": "MrBeast joins the voice channel: the last person to disconnect wins $1,000,000. But every 10 seconds, he makes the call more unbearable.",
+      "characterMotivations": {
+        "Beluga": "Wants the cash prize to buy an endless supply of cat food",
+        "Skittle": "Warns everyone that MrBeast challenges are psychological torture"
+      },
+      "conflict": "The challenge escalates with deafening audio, betrayal offers, and poetry spam.",
+      "escalationStages": [
+        "MrBeast plays ear-piercing elevator jazz music directly into the microphone at 200% volume.",
+        "Hecker uses an auto-stay bot script, but MrBeast counter-offers Hecker $50,000 to betray Beluga instantly.",
+        "Pablo starts reciting 400 lines of ancient Spanish poetry without taking a single breath."
+      ],
+      "climax": "Beluga's mouse battery dies right as MrBeast asks the final trivia question.",
+      "payoff": "Beluga accidentally leaves the call because he sneezed and smashed his head on the Escape key."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "MRBEAST JUST TRAPPED US IN A $1,000,000 DISCORD CALL 💀",
+      "hookThumbnailUrl": "trending/trending_mrbeast_challenge.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "MrBeast",
+    "attachment": "attachments/mrbeast_cash_briefcase.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Beluga",
+        "content": "guys why is a random billionaire in our voice channel",
+        "time": "Today at 4:00 PM",
+        "audioCues": [
+          {
+            "id": "cue-1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_mrbeast_challenge.jpg",
+        "hookHeadline": "MRBEAST JUST TRAPPED US IN A $1,000,000 DISCORD CALL 💀"
+      },
+      {
+        "id": 2,
+        "author": "Skittle",
+        "content": "BELUGA DO NOT JOIN THAT",
+        "time": "Today at 4:00 PM",
+        "audioCues": [
+          {
+            "id": "cue-2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "MrBeast",
+        "content": "WELCOME GUYS! I just locked this Discord server from the outside!",
+        "time": "Today at 4:01 PM",
+        "audioCues": [
+          {
+            "id": "cue-3",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 15,
+        "systemAlert": "",
+        "avatarUrl": "characters/mrbeast.jpg"
+      },
+      {
+        "id": 4,
+        "author": "MrBeast",
+        "content": "Whoever is the last person to disconnect from this voice call wins ONE MILLION DOLLARS!",
+        "time": "Today at 4:01 PM",
+        "audioCues": [
+          {
+            "id": "cue-4",
+            "type": "notification"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "VOICE CHANNEL LOCKED BY MRBEAST",
+        "avatarUrl": "characters/mrbeast.jpg"
+      },
+      {
+        "id": 5,
+        "author": "Beluga",
+        "content": "im staying forever",
+        "time": "Today at 4:01 PM",
+        "audioCues": [
+          {
+            "id": "cue-5",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 6,
+        "author": "Skittle",
+        "content": "you are going to regret this immediately",
+        "time": "Today at 4:02 PM",
+        "audioCues": [
+          {
+            "id": "cue-6",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 7,
+        "author": "MrBeast",
+        "content": "Alright, phase one! Playing elevator smooth jazz directly into your eardrums at 200 percent volume!",
+        "time": "Today at 4:02 PM",
+        "audioCues": [
+          {
+            "id": "cue-7",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/mrbeast.jpg"
+      },
+      {
+        "id": 8,
+        "author": "Beluga",
+        "content": "MY EARS",
+        "time": "Today at 4:02 PM",
+        "audioCues": [
+          {
+            "id": "cue-8",
+            "type": "notification"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 9,
+        "author": "Hecker",
+        "content": "deploying auto-stay quantum script to bypass audio damage",
+        "time": "Today at 4:03 PM",
+        "audioCues": [
+          {
+            "id": "cue-9",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 10,
+        "author": "MrBeast",
+        "content": "@Hecker I will literally wire you fifty grand right now to ban Beluga instead.",
+        "time": "Today at 4:03 PM",
+        "audioCues": [
+          {
+            "id": "cue-10",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/mrbeast.jpg"
+      },
+      {
+        "id": 11,
+        "author": "Hecker",
+        "content": "deal. initiating ban sequence on beluga.",
+        "time": "Today at 4:03 PM",
+        "audioCues": [
+          {
+            "id": "cue-11",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 12,
+        "author": "Beluga",
+        "content": "WAIT HECKER NO",
+        "time": "Today at 4:03 PM",
+        "audioCues": [
+          {
+            "id": "cue-12",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 13,
+        "author": "Pablo",
+        "content": "en un lugar de la mancha de cuyo nombre no quiero acordarme",
+        "time": "Today at 4:04 PM",
+        "audioCues": [
+          {
+            "id": "cue-13",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 14,
+        "author": "MrBeast",
+        "content": "Look at this gorgeous briefcase of cash sitting right here!",
+        "time": "Today at 4:04 PM",
+        "audioCues": [
+          {
+            "id": "cue-14",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/mrbeast.jpg"
+      },
+      {
+        "id": 15,
+        "author": "Beluga",
+        "content": "it is so shiny",
+        "time": "Today at 4:04 PM",
+        "audioCues": [
+          {
+            "id": "cue-15",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "attachmentUrl": "attachments/mrbeast_cash_briefcase.jpg"
+      },
+      {
+        "id": 16,
+        "author": "MrBeast",
+        "content": "Final trivia question for the million dollars! Quick, answer now!",
+        "time": "Today at 4:05 PM",
+        "audioCues": [
+          {
+            "id": "cue-16",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 20,
+        "systemAlert": "",
+        "avatarUrl": "characters/mrbeast.jpg"
+      },
+      {
+        "id": 17,
+        "author": "Skittle",
+        "content": "MOUSE BATTERY LOW",
+        "time": "Today at 4:05 PM",
+        "audioCues": [
+          {
+            "id": "cue-17",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": true,
+        "systemAlert": "BATTERY CRITICAL",
+        "typingFrames": 0
+      },
+      {
+        "id": 18,
+        "author": "Beluga",
+        "content": "AHHH",
+        "time": "Today at 4:05 PM",
+        "audioCues": [
+          {
+            "id": "cue-18",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 19,
+        "author": "Beluga",
+        "content": "i sneezed and smashed my head on the escape key",
+        "time": "Today at 4:05 PM",
+        "audioCues": [
+          {
+            "id": "cue-19",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": "USER DISCONNECTED"
+      }
+    ],
+    "durationSeconds": 53.7,
+    "videoUrl": "https://youtube.com/watch?v=CpKXyl6jHi8",
+    "publishAt": "2026-12-14T15:00:00.000Z"
   }
 ]
