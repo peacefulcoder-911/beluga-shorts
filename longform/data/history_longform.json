@@ -1813,5 +1813,22 @@
     "videoUrl": "https://youtube.com/watch?v=GFnUr6vMMXw",
     "publishAt": "2026-12-13T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-14T04:31:41.603Z",
+    "title": "When An Entity Joined Voice Chat At 3 AM... 👁️ (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga opens a mysterious 3 AM voice channel with zero ping.",
+      "centralSituation": "The gang joins the voice channel and hears eerie otherworldly Morse code.",
+      "conflict": "An unknown paranormal entity takes over server moderation permissions.",
+      "climax": "Elon Musk arrives to inspect the anomaly while Hecker tries to rewrite server reality.",
+      "payoff": "The entity turns out to be just a rogue microwave broadcasting Wi-Fi recipes."
+    },
+    "scenes": 4,
+    "totalMessages": 44,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1797222697387.jpg",
+    "durationSeconds": 113.7,
+    "videoUrl": "https://youtube.com/watch?v=pT5pyPXaIuQ",
+    "videoFile": "longform_1797222701605.mp4"
   }
 ]
