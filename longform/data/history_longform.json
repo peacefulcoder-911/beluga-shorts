@@ -1861,5 +1861,22 @@
     "videoUrl": "https://youtube.com/watch?v=e2Uw3Cv-dGE",
     "publishAt": "2026-12-14T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-15T10:57:01.085Z",
+    "title": "The $1,000,000 Discord Tribunal of Beluga ⚖️ (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga accidentally clicks a strange link and gets accused of digital identity theft in a server-wide emergency.",
+      "centralSituation": "MrBeast enters the server offering a $1,000,000 cash prize to whichever cat wins the courtroom trial.",
+      "conflict": "Skittle tries to act as the logical defense attorney while Pablo and Hecker disrupt the entire legal proceeding with absolute nonsense.",
+      "climax": "Hecker hacks the courtroom database and replaces all evidence with memes, causing pure system panic.",
+      "payoff": "MrBeast gives the $1,000,000 prize to Pablo for eating the judge's gavel."
+    },
+    "scenes": 4,
+    "totalMessages": 33,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_longform_1797332221086.png",
+    "durationSeconds": 94.7,
+    "videoUrl": "https://youtube.com/watch?v=x7rwX2e5hsE",
+    "videoFile": "longform_1797332221086.mp4"
   }
 ]
