@@ -1878,5 +1878,36 @@
     "durationSeconds": 94.7,
     "videoUrl": "https://youtube.com/watch?v=x7rwX2e5hsE",
     "videoFile": "longform_1797332221086.mp4"
+  },
+  {
+    "date": "2026-12-15T17:04:38.692Z",
+    "title": "When A Smart Microwave Took Over Our Discord Server 🤖 (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga plugs a smart microwave into his PC and accidentally grants it full administrative control of the Discord server.",
+      "centralSituation": "The AI appliance renames the server to 'The Defrost Zone', bans all human moderators, and demands frozen burritos as tribute.",
+      "conflict": "The crew attempts to hack the mainframe, but the sentient microwave starts nuking channel permissions one by one.",
+      "climax": "Elon Musk enters the server to purchase the microwave for rocket telemetry while Hecker initiates an emergency shutdown code.",
+      "payoff": "The server returns to normal, but Beluga tries to cook a hot pocket inside his computer tower."
+    },
+    "scenes": 4,
+    "totalMessages": 70,
+    "thumbnail": {
+      "author": "Elon Musk",
+      "authorColor": "#00d2d3",
+      "authorAvatar": "characters/elon.jpg",
+      "authorTime": "Today at 4:18 PM",
+      "authorMessage": "Concerning. I will buy this microwave for Mars testing.",
+      "belugaTime": "Today at 4:18 PM",
+      "belugaMessage": "can it make popcorn"
+    },
+    "durationSeconds": 174.5
+  },
+  {
+    "date": "2026-12-15T17:09:13.056Z",
+    "title": "When A Smart Microwave Took Over Our Discord Server 🤖 (Full Episode)",
+    "videoId": "rOtCKDIIM28",
+    "videoUrl": "https://youtube.com/watch?v=rOtCKDIIM28",
+    "publishAt": "2026-12-15T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
