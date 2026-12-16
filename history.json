@@ -109540,5 +109540,306 @@
     "durationSeconds": 57.53333333333333,
     "videoUrl": "https://youtube.com/watch?v=eTjfdGGyaZs",
     "publishAt": "2026-12-15T15:00:00.000Z"
+  },
+  {
+    "date": "2026-12-16T03:02:56.910Z",
+    "title": "Valve Banned Hecker's $10,000 Steam Account (Part 76) 💀",
+    "archetype": "trending_gaming",
+    "trendingTopic": "steam_account_ban_10k",
+    "category": "gaming",
+    "headline": "Gabe Newell Personally Bans 50,000 Cheaters in Steam Purge",
+    "hookHeadline": "GABE NEWELL JUST BANNED HECKER ON STEAM 💀",
+    "storyOutline": {
+      "hook": "Gabe Newell personally bans 50,000 cheaters in a massive Steam purge, hitting Hecker's 15-year-old account.",
+      "centralSituation": "Hecker gets hit with a direct VAC ban on his 15-year-old Steam account with 4,000 games because Beluga tried installing a free V-Bucks cheat.",
+      "characterMotivations": {
+        "Beluga": "Wanted free V-Bucks for a cat hat",
+        "Skittle": "Panics over the loss of thousands of dollars in games",
+        "Hecker": "Attempts to counter-hack Valve's mainframe",
+        "Lord Gabe": "Enforces digital justice without mercy"
+      },
+      "conflict": "Valve's automated anti-cheat system nukes the server inventory.",
+      "escalationStages": [
+        "Gabe Newell enters general chat declaring that summer discounts do not apply to server rules.",
+        "Hecker attempts to counter-hack Valve HQ, but Steam automatically charges Hecker's card for 80 copies of Bad Rats.",
+        "Skittle points out that Beluga's only game was Purble Place which was also uninstalled."
+      ],
+      "climax": "Gabe Newell converts Hecker's entire CS:GO skin inventory into virtual trading cards of Pablo.",
+      "payoff": "Beluga asks if he can appeal the ban by trading three half-eaten Doritos."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "GABE NEWELL JUST BANNED HECKER ON STEAM 💀",
+      "hookThumbnailUrl": "trending/trending_steam_ban.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "Lord Gabe",
+    "attachment": "attachments/steam_vac_ban_proof.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Beluga",
+        "content": "guys why is my steam library empty",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_steam_ban.jpg",
+        "hookHeadline": "GABE NEWELL JUST BANNED HECKER ON STEAM 💀"
+      },
+      {
+        "id": 2,
+        "author": "Skittle",
+        "content": "beluga WHAT did you click",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "Beluga",
+        "content": "i just wanted free v-bucks from a totally legit discord link",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-3",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 4,
+        "author": "Hecker",
+        "content": "BRO",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-4",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 15,
+        "systemAlert": ""
+      },
+      {
+        "id": 5,
+        "author": "Hecker",
+        "content": "MY 15 YEAR ACCOUNT",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-5",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 6,
+        "author": "Admin",
+        "content": "USER HECKER BANNED BY GLOBAL VAC PROTOCOL",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-6",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 7,
+        "author": "Skittle",
+        "content": "he had four thousand games...",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-7",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 8,
+        "author": "Lord Gabe",
+        "content": "Summer discounts do not apply to server rules.",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-8",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/gabe_valve.jpg"
+      },
+      {
+        "id": 9,
+        "author": "Hecker",
+        "content": "i am counter hacking valve headquarters right now",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-9",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 20,
+        "systemAlert": ""
+      },
+      {
+        "id": 10,
+        "author": "Lord Gabe",
+        "content": "Counter-attack failed. Your credit card has been charged for 80 copies of Bad Rats.",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-10",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/gabe_valve.jpg"
+      },
+      {
+        "id": 11,
+        "author": "Hecker",
+        "content": "NOOOOO",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-11",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 12,
+        "author": "Pablo",
+        "content": "i ate the steam deck charger",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-12",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 13,
+        "author": "Skittle",
+        "content": "beluga your only game was Purble Place and it got deleted too",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-13",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 14,
+        "author": "Beluga",
+        "content": "NOT PURBLE PLACE",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-14",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 15,
+        "author": "Lord Gabe",
+        "content": "All CS:GO knife skins have been converted into Pablo trading cards.",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-15",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": "STEAM GUARD: ACCOUNT PURGE COMPLETE",
+        "avatarUrl": "characters/gabe_valve.jpg"
+      },
+      {
+        "id": 16,
+        "author": "Beluga",
+        "content": "can i appeal the ban by trading three half-eaten Doritos",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-16",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "attachmentUrl": "attachments/steam_vac_ban_proof.jpg"
+      }
+    ],
+    "durationSeconds": 41,
+    "videoUrl": "https://youtube.com/watch?v=gHhDjLT9saQ"
   }
 ]
