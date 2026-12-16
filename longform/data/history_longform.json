@@ -1909,5 +1909,22 @@
     "videoUrl": "https://youtube.com/watch?v=rOtCKDIIM28",
     "publishAt": "2026-12-15T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-16T06:45:00.009Z",
+    "title": "The 100-Hour Extreme Discord Silence Challenge 🤫 (Full Episode)",
+    "storyOutline": {
+      "hook": "MrBeast initiates a 100-hour extreme Discord challenge with a massive cash prize.",
+      "centralSituation": "Beluga tries to win by typing in a weird cipher, causing total server panic.",
+      "conflict": "Skittle tries to stop Beluga before the server gets disqualified by MrBeast's automated mods.",
+      "climax": "Elon Musk suddenly joins to buy the server halfway through the challenge.",
+      "payoff": "Beluga accidentally wins by sending a single cat emoji at the 99th hour."
+    },
+    "scenes": 4,
+    "totalMessages": 70,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1797403496186.jpg",
+    "durationSeconds": 169.7,
+    "videoUrl": "https://youtube.com/watch?v=8jiOThnvl-I",
+    "videoFile": "longform_1797403500011.mp4"
   }
 ]
