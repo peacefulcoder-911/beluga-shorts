@@ -114066,5 +114066,306 @@
     ],
     "durationSeconds": 42.36666666666667,
     "videoUrl": "https://youtube.com/watch?v=18caam_virY"
+  },
+  {
+    "date": "2026-12-17T23:43:54.700Z",
+    "title": "The Duolingo Owl Infiltrated Discord At 3 AM (Part 34) 💀",
+    "archetype": "trending_internet_culture",
+    "trendingTopic": "duolingo_owl_threat",
+    "category": "internet_culture",
+    "headline": "Duolingo Owl Unhinged Push Notifications Spark Worldwide Memes",
+    "hookHeadline": "THE DUOLINGO OWL IS INSIDE OUR DISCORD SERVER 💀",
+    "storyOutline": {
+      "hook": "Beluga forgets his daily language lesson and instantly triggers an all-out digital lockdown.",
+      "centralSituation": "Beluga breaks his 350-day Spanish streak, and Duo the Owl immediately joins general chat with administrator permissions.",
+      "characterMotivations": {
+        "Beluga": "Wants to ignore homework and stay cozy",
+        "Skittle": "Begs everyone to take the threat seriously"
+      },
+      "conflict": "An unhinged mascot takes over server administration with terrifying speed",
+      "escalationStages": [
+        "Duo replaces all English letters in the chat with Spanish subjunctive verbs.",
+        "Pablo is thrilled and starts singing salsa, while Hecker gets locked in a digital Spanish conjugation chamber.",
+        "Skittle tries to use Google Translate, but Duo revokes Skittle's internet license."
+      ],
+      "climax": "Duo announces that Beluga's family will only be returned once Beluga conjugates haber in 14 different tenses.",
+      "payoff": "Beluga replies: donde esta la biblioteca senor owl i am literally a cat."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "THE DUOLINGO OWL IS INSIDE OUR DISCORD SERVER 💀",
+      "hookThumbnailUrl": "trending/trending_duolingo_owl.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "Duo The Owl",
+    "attachment": "attachments/duolingo_streak_alert.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Beluga",
+        "content": "guys i missed one single spanish lesson",
+        "time": "Today at 3:00 AM",
+        "audioCues": [
+          {
+            "id": "c1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_duolingo_owl.jpg",
+        "hookHeadline": "THE DUOLINGO OWL IS INSIDE OUR DISCORD SERVER 💀"
+      },
+      {
+        "id": 2,
+        "author": "Skittle",
+        "content": "WHY WOULD YOU DO THAT",
+        "time": "Today at 3:00 AM",
+        "audioCues": [
+          {
+            "id": "c2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "Hecker",
+        "content": "it is just an app beluga. how bad can it be",
+        "time": "Today at 3:01 AM",
+        "audioCues": [
+          {
+            "id": "c3",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 4,
+        "author": "Admin Lester",
+        "content": "WHO GAVE ADMIN ROLE TO A NEON GREEN BIRD",
+        "time": "Today at 3:01 AM",
+        "audioCues": [
+          {
+            "id": "c4",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 18,
+        "systemAlert": "UNKNOWN USER JOINED: DUO THE OWL"
+      },
+      {
+        "id": 5,
+        "author": "Duo The Owl",
+        "content": "Spanish or vanish, Beluga. Your streak is zero.",
+        "time": "Today at 3:02 AM",
+        "audioCues": [
+          {
+            "id": "c5",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/duo_owl.jpg"
+      },
+      {
+        "id": 6,
+        "author": "Beluga",
+        "content": "oh no",
+        "time": "Today at 3:02 AM",
+        "audioCues": [
+          {
+            "id": "c6",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 7,
+        "author": "Duo The Owl",
+        "content": "Todos los mensajes ahora deben estar en subjuntivo.",
+        "time": "Today at 3:02 AM",
+        "audioCues": [
+          {
+            "id": "c7",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/duo_owl.jpg"
+      },
+      {
+        "id": 8,
+        "author": "Skittle",
+        "content": "i cant read any of this chat anymore",
+        "time": "Today at 3:03 AM",
+        "audioCues": [
+          {
+            "id": "c8",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 9,
+        "author": "Pablo",
+        "content": "OYE COMO VA MI AMIGO SALSA DANCING TIME",
+        "time": "Today at 3:03 AM",
+        "audioCues": [
+          {
+            "id": "c9",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 10,
+        "author": "Hecker",
+        "content": "let me just bypass his firewall real quick—",
+        "time": "Today at 3:04 AM",
+        "audioCues": [
+          {
+            "id": "c10",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 20,
+        "systemAlert": ""
+      },
+      {
+        "id": 11,
+        "author": "Duo The Owl",
+        "content": "ACCESS DENIED. ENJOY THE VERB CONJUGATION CHAMBER, HECKER.",
+        "time": "Today at 3:04 AM",
+        "audioCues": [
+          {
+            "id": "c11",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "USER HECKER MUTED FOR 999 HOURS",
+        "avatarUrl": "characters/duo_owl.jpg"
+      },
+      {
+        "id": 12,
+        "author": "Skittle",
+        "content": "opening google translate right now",
+        "time": "Today at 3:05 AM",
+        "audioCues": [
+          {
+            "id": "c12",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 13,
+        "author": "Duo The Owl",
+        "content": "Your internet license has been officially revoked, Skittle.",
+        "time": "Today at 3:05 AM",
+        "audioCues": [
+          {
+            "id": "c13",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/duo_owl.jpg"
+      },
+      {
+        "id": 14,
+        "author": "Skittle",
+        "content": "wait my wifi just turned off—",
+        "time": "Today at 3:05 AM",
+        "audioCues": [
+          {
+            "id": "c14",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 15,
+        "author": "Duo The Owl",
+        "content": "Beluga. Your family is currently inside a language detention center. Conjugate haber in 14 tenses to negotiate their release.",
+        "time": "Today at 3:06 AM",
+        "audioCues": [
+          {
+            "id": "c15",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": "HOSTAGES SECURED IN DUOLINGO HEADQUARTERS",
+        "avatarUrl": "characters/duo_owl.jpg",
+        "attachmentUrl": "attachments/duolingo_streak_alert.jpg"
+      },
+      {
+        "id": 16,
+        "author": "Beluga",
+        "content": "donde esta la biblioteca senor owl i am literally a cat.",
+        "time": "Today at 3:06 AM",
+        "audioCues": [
+          {
+            "id": "c16",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      }
+    ],
+    "durationSeconds": 45.266666666666666,
+    "videoUrl": "https://youtube.com/watch?v=MTBTZrqL9S4"
   }
 ]
