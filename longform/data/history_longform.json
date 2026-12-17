@@ -1974,5 +1974,36 @@
     "durationSeconds": 120.5,
     "videoUrl": "https://youtube.com/watch?v=ev1zgvMynkE",
     "videoFile": "longform_1797458041507.mp4"
+  },
+  {
+    "date": "2026-12-17T03:32:12.007Z",
+    "title": "When An Entity Joined Voice Chat At 3 AM... 👁️ (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga clicks on a weird unlisted voice channel at 3:00 AM.",
+      "centralSituation": "An otherworldly entity with distorted audio and impossible ping joins the server voice chat.",
+      "conflict": "The entity starts predicting future messages and demanding administrative control.",
+      "climax": "Elon Musk drops into the voice channel to claim ownership of the paranormal dimensional anomaly.",
+      "payoff": "The entity turns out to be just another bot playing creepy sound effects from a microwave."
+    },
+    "scenes": 4,
+    "totalMessages": 46,
+    "thumbnail": {
+      "author": "Elon Musk",
+      "authorColor": "#757575",
+      "authorAvatar": "characters/elon.jpg",
+      "authorTime": "Today at 3:03 AM",
+      "authorMessage": "Concerning.",
+      "belugaTime": "Today at 3:03 AM",
+      "belugaMessage": "why is the ping 9999ms"
+    },
+    "durationSeconds": 104.5
+  },
+  {
+    "date": "2026-12-17T03:34:54.775Z",
+    "title": "When An Entity Joined Voice Chat At 3 AM... 👁️ (Full Episode)",
+    "videoId": "APcENnvyN08",
+    "videoUrl": "https://youtube.com/watch?v=APcENnvyN08",
+    "publishAt": "2026-12-17T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
