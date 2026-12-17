@@ -2005,5 +2005,22 @@
     "videoUrl": "https://youtube.com/watch?v=APcENnvyN08",
     "publishAt": "2026-12-17T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-17T18:34:43.106Z",
+    "title": "The Leaning Tower of Pisa Ancient Wi-Fi Scandal 🗼 (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga discovers a hidden blueprint inside a historical photo of the Leaning Tower of Pisa.",
+      "centralSituation": "The server logs into a voice call to investigate if historical monuments were actually ancient tech devices.",
+      "conflict": "Elon Musk joins the chat to claim ownership of the ancient router tower and threatens to charge a subscription fee for gravity.",
+      "climax": "Hecker attempts to hack the tower's firmware while the server tries to prevent a global historical collapse.",
+      "payoff": "The tower straightens out because everyone forgot their Wi-Fi password, fixing history entirely."
+    },
+    "scenes": 4,
+    "totalMessages": 54,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1797532479056.jpg",
+    "durationSeconds": 149.9,
+    "videoUrl": "https://youtube.com/watch?v=aFXNviSdUjs",
+    "videoFile": "longform_1797532483107.mp4"
   }
 ]
