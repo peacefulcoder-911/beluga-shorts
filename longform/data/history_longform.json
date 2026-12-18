@@ -2053,5 +2053,22 @@
     "videoUrl": "https://youtube.com/watch?v=PE4XcVjhy4g",
     "publishAt": "2026-12-18T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-18T18:17:21.843Z",
+    "title": "When A Quantum AI Glitch Opened A Secret 3 AM Discord Portal 🌀 (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga finds a weird 3 AM ping originating from an invisible channel named room-404.",
+      "centralSituation": "The server logs into a chaotic voice call to investigate quantum server physics.",
+      "conflict": "An alternate futuristic admin locks the server inside a looping timeline.",
+      "climax": "Hecker hacks the dimensional firewall using outdated meme formats.",
+      "payoff": "The server is restored, but Beluga is accidentally duplicated into two cats."
+    },
+    "scenes": 4,
+    "totalMessages": 59,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1797617836705.jpg",
+    "durationSeconds": 145.8,
+    "videoUrl": "https://youtube.com/watch?v=z9avUhYD9tA",
+    "videoFile": "longform_1797617841844.mp4"
   }
 ]
