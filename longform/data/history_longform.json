@@ -2022,5 +2022,36 @@
     "durationSeconds": 149.9,
     "videoUrl": "https://youtube.com/watch?v=aFXNviSdUjs",
     "videoFile": "longform_1797532483107.mp4"
+  },
+  {
+    "date": "2026-12-18T02:41:51.484Z",
+    "title": "The $1,000,000 Discord Tribunal of Beluga ⚖️ (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga accidentally triggers a catastrophic server error that turns the entire Discord server into a formal legal courtroom with a million-dollar bounty.",
+      "centralSituation": "MrBeast enters the server and announces a $1,000,000 cash reward for whoever wins the ultimate server tribunal trial.",
+      "conflict": "Skittle tries to prove Beluga's utter incompetence while Hecker hacks the court docket and Pablo offers completely nonsensical defense arguments.",
+      "climax": "A high-tension voice call full of chaotic cross-examinations leads to a sudden twist regarding the server's ownership.",
+      "payoff": "MrBeast awards the million dollars to an unexpected participant, leaving Beluga utterly bewildered."
+    },
+    "scenes": 4,
+    "totalMessages": 65,
+    "thumbnail": {
+      "author": "MrBeast",
+      "authorColor": "#ff4757",
+      "authorAvatar": "characters/mrbeast.jpg",
+      "authorTime": "Today at 4:20 PM",
+      "authorMessage": "WHOEVER WINS THIS TRIBUNAL GETS $1,000,000 CASH!",
+      "belugaTime": "Today at 4:20 PM",
+      "belugaMessage": "can i buy a fish with that"
+    },
+    "durationSeconds": 171
+  },
+  {
+    "date": "2026-12-18T02:46:01.907Z",
+    "title": "The $1,000,000 Discord Tribunal of Beluga ⚖️ (Full Episode)",
+    "videoId": "PE4XcVjhy4g",
+    "videoUrl": "https://youtube.com/watch?v=PE4XcVjhy4g",
+    "publishAt": "2026-12-18T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
