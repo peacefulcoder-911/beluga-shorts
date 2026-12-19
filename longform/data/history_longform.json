@@ -2101,5 +2101,22 @@
     "videoUrl": "https://youtube.com/watch?v=cs8DV495Zro",
     "publishAt": "2026-12-19T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-19T17:47:23.647Z",
+    "title": "The $1,000,000 Supreme Discord Tribunal ⚖️ (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga accidentally deletes the server's favorite emoji, triggering a multi-million dollar lawsuit.",
+      "centralSituation": "MrBeast enters the server and puts up a $1,000,000 reward for whoever wins the ultimate Discord tribunal trial.",
+      "conflict": "Skittle acts as prosecutor, Hecker defends the impossible network logs, and Pablo confesses to eating the keyboard.",
+      "climax": "Elon Musk joins to inspect the code while the courtroom descends into total anarchy.",
+      "payoff": "MrBeast awards the million dollars to a completely random cat gif."
+    },
+    "scenes": 4,
+    "totalMessages": 80,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1797702438811.jpg",
+    "durationSeconds": 192.5,
+    "videoUrl": "https://youtube.com/watch?v=T6DZchFhNWo",
+    "videoFile": "longform_1797702443648.mp4"
   }
 ]
