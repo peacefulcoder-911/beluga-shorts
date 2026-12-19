@@ -118156,5 +118156,336 @@
     ],
     "durationSeconds": 44.86666666666667,
     "videoUrl": "https://youtube.com/watch?v=dHTjKVoed4g"
+  },
+  {
+    "date": "2026-12-19T23:14:29.914Z",
+    "title": "Hecker Plugged In An RTX 5090  (Part 66) (Part 69) 💀",
+    "archetype": "trending_tech_ai",
+    "trendingTopic": "rtx_5090_power_grid",
+    "category": "tech_ai",
+    "headline": "Nvidia RTX 5090 Melts Neighborhood Power Grids",
+    "hookHeadline": "BRO PLUGGED IN AN RTX 5090 AND THE CITY WENT DARK 💀",
+    "storyOutline": {
+      "hook": "Immediate blackout as Hecker boots up his brand new Nvidia graphics card.",
+      "centralSituation": "Hecker finally gets a brand new RTX 5090 GPU and turns it on to play Minecraft at 10,000 FPS, instantly dimming the streetlights in three neighboring states.",
+      "characterMotivations": {
+        "Beluga": "Wants to know if he can download Shrek 2 in 8K.",
+        "Skittle": "Panics as the neighborhood power grid melts."
+      },
+      "conflict": "The massive power draw causes a complete municipal electrical crisis.",
+      "escalationStages": [
+        "Jensen Huang joins the voice call congratulating Hecker on buying more GPUs, while Hecker's room temperature hits 400 degrees.",
+        "Admin reports that the server lag is reaching 99,999 ms ping.",
+        "Pablo announces that his toaster in Mexico just started running Cyberpunk 2077 through the shared Wi-Fi."
+      ],
+      "climax": "The local electrical substation launches into low Earth orbit as a makeshift jet turbine.",
+      "payoff": "Beluga asks if he can fry bacon directly on the heat sink while downloading Shrek 2 in 8K."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "BRO PLUGGED IN AN RTX 5090 AND THE CITY WENT DARK 💀",
+      "hookThumbnailUrl": "trending/trending_rtx_5090.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "Jensen Huang",
+    "attachment": "attachments/melted_power_meter.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Beluga",
+        "content": "hey hecker did your new graphics card arrive yet",
+        "time": "Today at 4:12 PM",
+        "audioCues": [
+          {
+            "id": "cue-1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_rtx_5090.jpg",
+        "hookHeadline": "BRO PLUGGED IN AN RTX 5090 AND THE CITY WENT DARK 💀"
+      },
+      {
+        "id": 2,
+        "author": "Hecker",
+        "content": "just plugged in the RTX 5090",
+        "time": "Today at 4:12 PM",
+        "audioCues": [
+          {
+            "id": "cue-2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 15,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "Skittle",
+        "content": "WAIT WHY DID ALL THE STREETLIGHTS GO OUT",
+        "time": "Today at 4:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-3",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 4,
+        "author": "Beluga",
+        "content": "my microwave is glowing in the dark",
+        "time": "Today at 4:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-4",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 5,
+        "author": "Hecker",
+        "content": "running Minecraft at 10000 FPS now",
+        "time": "Today at 4:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-5",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 6,
+        "author": "Skittle",
+        "content": "UNPLUG IT RIGHT NOW",
+        "time": "Today at 4:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-6",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "CRITICAL POWER SURGE DETECTED"
+      },
+      {
+        "id": 7,
+        "author": "Jensen Huang",
+        "content": "The more you buy, the more you save.",
+        "time": "Today at 4:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-7",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/jensen_huang.jpg"
+      },
+      {
+        "id": 8,
+        "author": "Beluga",
+        "content": "who is this guy in the leather jacket",
+        "time": "Today at 4:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-8",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 9,
+        "author": "Jensen Huang",
+        "content": "Your room temperature hitting 400 degrees is completely normal performance metrics.",
+        "time": "Today at 4:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-9",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 18,
+        "systemAlert": "",
+        "avatarUrl": "characters/jensen_huang.jpg"
+      },
+      {
+        "id": 10,
+        "author": "Jensen Huang",
+        "content": "Omniverse ray tracing requires immense sacrifice from local municipalities.",
+        "time": "Today at 4:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-10",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/jensen_huang.jpg"
+      },
+      {
+        "id": 11,
+        "author": "Admin",
+        "content": "RULE 4: SERVER LAG HAS REACHED 99,999 MS PING",
+        "time": "Today at 4:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-11",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 12,
+        "author": "Skittle",
+        "content": "everything is literally freezing",
+        "time": "Today at 4:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-12",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 13,
+        "author": "Pablo",
+        "content": "my toaster in Mexico just started running Cyberpunk 2077 through the shared Wi-Fi",
+        "time": "Today at 4:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-13",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 14,
+        "author": "Hecker",
+        "content": "look at my electric meter outside",
+        "time": "Today at 4:17 PM",
+        "audioCues": [
+          {
+            "id": "cue-14",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 15,
+        "author": "Hecker",
+        "content": "[ATTACHMENT: melted_power_meter]",
+        "time": "Today at 4:17 PM",
+        "audioCues": [
+          {
+            "id": "cue-15",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 16,
+        "author": "Skittle",
+        "content": "IT IS LITERALLY DEFYING THE LAWS OF PHYSICS",
+        "time": "Today at 4:17 PM",
+        "audioCues": [
+          {
+            "id": "cue-16",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "attachmentUrl": "attachments/melted_power_meter.jpg"
+      },
+      {
+        "id": 17,
+        "author": "Admin",
+        "content": "THE LOCAL SUBSTATION JUST LAUNCHED INTO LOW EARTH ORBIT",
+        "time": "Today at 4:18 PM",
+        "audioCues": [
+          {
+            "id": "cue-17",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "SUBSTATION ORBITAL LAUNCH COMPLETE"
+      },
+      {
+        "id": 18,
+        "author": "Beluga",
+        "content": "can i fry bacon directly on the heat sink while downloading Shrek 2 in 8K",
+        "time": "Today at 4:18 PM",
+        "audioCues": [
+          {
+            "id": "cue-18",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      }
+    ],
+    "durationSeconds": 51.96666666666667,
+    "videoUrl": "https://youtube.com/watch?v=P3HxDklAZMs"
   }
 ]
