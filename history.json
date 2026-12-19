@@ -116513,5 +116513,986 @@
     ],
     "durationSeconds": 45.233333333333334,
     "videoUrl": "https://youtube.com/watch?v=EElTq6-gG38"
+  },
+  {
+    "date": "2026-12-19T02:27:11.141Z",
+    "title": "Asking Elon Musk For $1 Billion (Part 31) 💀",
+    "archetype": "trending_tech_ai",
+    "trendingTopic": "asking_elon_1_billion",
+    "category": "tech_ai",
+    "headline": "Beluga DMs Elon Musk Asking For $1 Billion",
+    "hookHeadline": "BRO ASKED ELON MUSK FOR 1 BILLION DOLLARS 💀",
+    "storyOutline": {
+      "hook": "Beluga casually DMs Elon Musk on Discord asking for one billion dollars with extreme politeness.",
+      "centralSituation": "Beluga DMs Elon Musk asking for $1 billion using polite manners. Elon wires the money, but reveals Beluga actually bought Twitter and owes $44 billion.",
+      "characterMotivations": {
+        "Beluga": "Wants to test if polite DMs work on billionaires",
+        "Skittle": "Warns everyone that billionaires never reply to random cats"
+      },
+      "conflict": "The trending event spiraled completely out of hand",
+      "escalationStages": [
+        "Skittle mocks Beluga for expecting the richest man on Earth to reply to a talking cat on Discord.",
+        "Beluga shares the verified DM screenshot showing Elon accepted his answer to a riddle.",
+        "A system wire alert triggers for $1,000,000,000 from The Boring Company."
+      ],
+      "climax": "Elon Musk joins the voice call informing Beluga he is now the CEO of Twitter and has to fix the servers.",
+      "payoff": "Beluga asks if he can return Twitter for a Roblox gift card because he doesn't even have hands."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "BRO ASKED ELON MUSK FOR 1 BILLION DOLLARS 💀",
+      "hookThumbnailUrl": "trending/trending_elon_billion.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "Elon Musk",
+    "attachment": "attachments/elon_dm_billion.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Beluga",
+        "content": "hey elon musk can i have one billion dollars please",
+        "time": "Today at 3:12 PM",
+        "audioCues": [
+          {
+            "id": "cue-1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_elon_billion.jpg",
+        "hookHeadline": "BRO ASKED ELON MUSK FOR 1 BILLION DOLLARS 💀"
+      },
+      {
+        "id": 2,
+        "author": "Skittle",
+        "content": "bro thinks the richest man on Earth is just gonna reply to a Discord cat 💀",
+        "time": "Today at 3:12 PM",
+        "audioCues": [
+          {
+            "id": "cue-2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "Beluga",
+        "content": "i used very polite manners though",
+        "time": "Today at 3:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-3",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 4,
+        "author": "Hecker",
+        "content": "checking orbital satellites... zero chance he even opens the DM.",
+        "time": "Today at 3:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-4",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 5,
+        "author": "Admin",
+        "content": "STOP PINGING TECH BILLIONAIRES OR YOU WILL BE BANNED",
+        "time": "Today at 3:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-5",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 6,
+        "author": "Pablo",
+        "content": "i ate a rocket engine part",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-6",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 7,
+        "author": "Beluga",
+        "content": "wait he just replied",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-7",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 20,
+        "systemAlert": ""
+      },
+      {
+        "id": 8,
+        "author": "Skittle",
+        "content": "there is literally no way show proof right now",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-8",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 9,
+        "author": "Beluga",
+        "content": "he asked me a riddle about quantum physics and i said meow",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-9",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 10,
+        "author": "Hecker",
+        "content": "wait... network traffic is spiking across the entire data center.",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-10",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 11,
+        "author": "Admin",
+        "content": "WHAT IS THAT SOUND",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-11",
+            "type": "notification"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "CRITICAL WIRE TRANSFER DETECTED"
+      },
+      {
+        "id": 12,
+        "author": "Beluga",
+        "content": "my phone is vibrating really fast",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-12",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 13,
+        "author": "Beluga",
+        "content": "",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-13",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 14,
+        "author": "Skittle",
+        "content": "BRO HE ACTUALLY SENT ONE BILLION DOLLARS FROM THE BORING COMPANY 💀💀💀",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-14",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "attachmentUrl": "attachments/elon_dm_billion.jpg"
+      },
+      {
+        "id": 15,
+        "author": "Hecker",
+        "content": "the transaction bypasses global banking security entirely wtf",
+        "time": "Today at 3:17 PM",
+        "audioCues": [
+          {
+            "id": "cue-15",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 16,
+        "author": "Admin",
+        "content": "WE ARE ALL GOING TO PRISON",
+        "time": "Today at 3:17 PM",
+        "audioCues": [
+          {
+            "id": "cue-16",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 17,
+        "author": "Elon Musk",
+        "content": "Concerning.",
+        "time": "Today at 3:17 PM",
+        "audioCues": [
+          {
+            "id": "cue-17",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/elon_musk.jpg"
+      },
+      {
+        "id": 18,
+        "author": "Skittle",
+        "content": "HE JOINED THE VOICE CALL RUN",
+        "time": "Today at 3:18 PM",
+        "audioCues": [
+          {
+            "id": "cue-18",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 19,
+        "author": "Elon Musk",
+        "content": "Fate loves irony. You accepted the wire, so you now legally own Twitter and owe 44 billion dollars.",
+        "time": "Today at 3:18 PM",
+        "audioCues": [
+          {
+            "id": "cue-19",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/elon_musk.jpg"
+      },
+      {
+        "id": 20,
+        "author": "Beluga",
+        "content": "oh",
+        "time": "Today at 3:18 PM",
+        "audioCues": [
+          {
+            "id": "cue-20",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 21,
+        "author": "Elon Musk",
+        "content": "Fix the servers. The algorithm requires more memes immediately.",
+        "time": "Today at 3:19 PM",
+        "audioCues": [
+          {
+            "id": "cue-21",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/elon_musk.jpg"
+      },
+      {
+        "id": 22,
+        "author": "Beluga",
+        "content": "can i return twitter for a roblox gift card because i do not even have hands",
+        "time": "Today at 3:19 PM",
+        "audioCues": [
+          {
+            "id": "cue-22",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      }
+    ],
+    "durationSeconds": 57.6,
+    "videoUrl": "https://youtube.com/watch?v=eSDLGlB7mSU",
+    "publishAt": "2026-12-19T07:30:00.000Z"
+  },
+  {
+    "date": "2026-12-19T02:29:31.910Z",
+    "title": "Valve Banned Hecker's $10,000 Steam Account (Part 71) 💀",
+    "archetype": "trending_gaming",
+    "trendingTopic": "steam_account_ban_10k",
+    "category": "gaming",
+    "headline": "Gabe Newell Personally Bans 50,000 Cheaters in Steam Purge",
+    "hookHeadline": "GABE NEWELL JUST BANNED HECKER ON STEAM 💀",
+    "storyOutline": {
+      "hook": "Immediate visual breaking topic followed by Beluga's chaotic action.",
+      "centralSituation": "Hecker gets hit with a direct VAC ban on his 15-year-old Steam account with 4,000 games because Beluga tried installing a free V-Bucks cheat.",
+      "characterMotivations": {
+        "Beluga": "Wanted free V-Bucks for a cat skin",
+        "Skittle": "Panics as Hecker's account burns"
+      },
+      "conflict": "Valve's automated anti-cheat detected illegal catnip scripts.",
+      "escalationStages": [
+        "Gabe Newell enters general chat declaring that summer discounts do not apply to server rules.",
+        "Hecker attempts to counter-hack Valve HQ, but Steam automatically charges Hecker's card for 80 copies of Bad Rats.",
+        "Skittle points out that Beluga's only game was Purble Place which was also uninstalled."
+      ],
+      "climax": "Gabe Newell converts Hecker's entire CS:GO skin inventory into virtual trading cards of Pablo.",
+      "payoff": "Beluga asks if he can appeal the ban by trading three half-eaten Doritos."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "GABE NEWELL JUST BANNED HECKER ON STEAM 💀",
+      "hookThumbnailUrl": "trending/trending_steam_ban.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "Lord Gabe",
+    "attachment": "attachments/steam_vac_ban_proof.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Beluga",
+        "content": "i tried downloading a free v-bucks generator on steam",
+        "time": "Today at 4:12 PM",
+        "audioCues": [
+          {
+            "id": "c1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_steam_ban.jpg",
+        "hookHeadline": "GABE NEWELL JUST BANNED HECKER ON STEAM 💀"
+      },
+      {
+        "id": 2,
+        "author": "Skittle",
+        "content": "V-BUCKS? ON STEAM??",
+        "time": "Today at 4:12 PM",
+        "audioCues": [
+          {
+            "id": "c2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "Skittle",
+        "content": "BELUGA THAT MAKES ZERO SENSE",
+        "time": "Today at 4:12 PM",
+        "audioCues": [
+          {
+            "id": "c3",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 4,
+        "author": "Hecker",
+        "content": "mainframe breached.",
+        "time": "Today at 4:13 PM",
+        "audioCues": [
+          {
+            "id": "c4",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 5,
+        "author": "Hecker",
+        "content": "wait.",
+        "time": "Today at 4:13 PM",
+        "audioCues": [
+          {
+            "id": "c5",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 18,
+        "systemAlert": ""
+      },
+      {
+        "id": 6,
+        "author": "Hecker",
+        "content": "MY 15-YEAR ACCOUNT",
+        "time": "Today at 4:13 PM",
+        "audioCues": [
+          {
+            "id": "c6",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 7,
+        "author": "Hecker",
+        "content": "IT HAS FOUR THOUSAND GAMES",
+        "time": "Today at 4:13 PM",
+        "audioCues": [
+          {
+            "id": "c7",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 8,
+        "author": "Admin",
+        "content": "RULE 4: NO ILLEGAL FORTNITE MODS IN GENERAL",
+        "time": "Today at 4:14 PM",
+        "audioCues": [
+          {
+            "id": "c8",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 9,
+        "author": "Pablo",
+        "content": "i sold my graphics card for a potato",
+        "time": "Today at 4:14 PM",
+        "audioCues": [
+          {
+            "id": "c9",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 10,
+        "author": "Lord Gabe",
+        "content": "Summer discounts do not apply to server rules.",
+        "time": "Today at 4:14 PM",
+        "audioCues": [
+          {
+            "id": "c10",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/gabe_valve.jpg"
+      },
+      {
+        "id": 11,
+        "author": "Hecker",
+        "content": "IM FIREWALLING VALVE HQ RIGHT NOW",
+        "time": "Today at 4:15 PM",
+        "audioCues": [
+          {
+            "id": "c11",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 20,
+        "systemAlert": ""
+      },
+      {
+        "id": 12,
+        "author": "Lord Gabe",
+        "content": "Access denied. Your credit card has been charged for 80 copies of Bad Rats.",
+        "time": "Today at 4:15 PM",
+        "audioCues": [
+          {
+            "id": "c12",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/gabe_valve.jpg"
+      },
+      {
+        "id": 13,
+        "author": "Hecker",
+        "content": "NO NOT BAD RATS",
+        "time": "Today at 4:15 PM",
+        "audioCues": [
+          {
+            "id": "c13",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 14,
+        "author": "Skittle",
+        "content": "Beluga your only game was Purble Place and it got uninstalled too",
+        "time": "Today at 4:16 PM",
+        "audioCues": [
+          {
+            "id": "c14",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 15,
+        "author": "Lord Gabe",
+        "content": "Converting all CS:GO inventory into virtual trading cards of Pablo.",
+        "time": "Today at 4:16 PM",
+        "audioCues": [
+          {
+            "id": "c15",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": "VAC BAN ISSUED",
+        "avatarUrl": "characters/gabe_valve.jpg"
+      },
+      {
+        "id": 16,
+        "author": "Beluga",
+        "content": "can i appeal the ban by trading three half-eaten Doritos",
+        "time": "Today at 4:17 PM",
+        "audioCues": [
+          {
+            "id": "c16",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "attachmentUrl": "attachments/steam_vac_ban_proof.jpg"
+      }
+    ],
+    "durationSeconds": 40.36666666666667,
+    "videoUrl": "https://youtube.com/watch?v=RABMt7aRYm4",
+    "publishAt": "2026-12-19T11:30:00.000Z"
+  },
+  {
+    "date": "2026-12-19T02:31:48.088Z",
+    "title": "The Duolingo Owl Infiltrated Discord At 3 AM (Part 8) 💀",
+    "archetype": "trending_internet_culture",
+    "trendingTopic": "duolingo_owl_threat",
+    "category": "internet_culture",
+    "headline": "Duolingo Owl Unhinged Push Notifications Spark Worldwide Memes",
+    "hookHeadline": "THE DUOLINGO OWL IS INSIDE OUR DISCORD SERVER 💀",
+    "storyOutline": {
+      "hook": "Beluga forgets his 350-day Spanish streak and immediately faces digital terror.",
+      "centralSituation": "Beluga breaks his 350-day Spanish streak, and Duo the Owl immediately joins general chat with administrator permissions.",
+      "characterMotivations": {
+        "Beluga": "Innocently admits to missing his Spanish lesson.",
+        "Skittle": "Warns everyone about the ominous consequences."
+      },
+      "conflict": "The unhinged mascot takes over the entire server infrastructure.",
+      "escalationStages": [
+        "Duo replaces all English letters in the chat with Spanish subjunctive verbs.",
+        "Pablo is thrilled and starts singing salsa, while Hecker gets locked in a digital Spanish conjugation chamber.",
+        "Skittle tries to use Google Translate, but Duo revokes Skittle's internet license."
+      ],
+      "climax": "Duo announces that Beluga's family will only be returned once Beluga conjugates haber in 14 different tenses.",
+      "payoff": "Beluga replies: donde esta la biblioteca senor owl i am literally a cat."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "THE DUOLINGO OWL IS INSIDE OUR DISCORD SERVER 💀",
+      "hookThumbnailUrl": "trending/trending_duolingo_owl.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "Duo The Owl",
+    "attachment": "attachments/duolingo_streak_alert.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Beluga",
+        "content": "guys i think i lost my spanish streak today",
+        "time": "Today at 3:00 AM",
+        "audioCues": [
+          {
+            "id": "cue-1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_duolingo_owl.jpg",
+        "hookHeadline": "THE DUOLINGO OWL IS INSIDE OUR DISCORD SERVER 💀"
+      },
+      {
+        "id": 2,
+        "author": "Skittle",
+        "content": "BELUGA WHAT DID YOU DO",
+        "time": "Today at 3:00 AM",
+        "audioCues": [
+          {
+            "id": "cue-2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "Hecker",
+        "content": "firewall integrity holding steady. nothing can break through my proxy",
+        "time": "Today at 3:01 AM",
+        "audioCues": [
+          {
+            "id": "cue-3",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 4,
+        "author": "Duo The Owl",
+        "content": "SPANISH OR VANISH. YOUR 350 DAYS END NOW.",
+        "time": "Today at 3:01 AM",
+        "audioCues": [
+          {
+            "id": "cue-4",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 15,
+        "systemAlert": "",
+        "avatarUrl": "characters/duo_owl.jpg"
+      },
+      {
+        "id": 5,
+        "author": "Beluga",
+        "content": "uh why is the green bird typing in all caps",
+        "time": "Today at 3:01 AM",
+        "audioCues": [
+          {
+            "id": "cue-5",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 6,
+        "author": "Skittle",
+        "content": "LEAVE THE SERVER RIGHT NOW",
+        "time": "Today at 3:02 AM",
+        "audioCues": [
+          {
+            "id": "cue-6",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 7,
+        "author": "Duo The Owl",
+        "content": "ALL CHAT IS NOW MANDATORY SUBJUNCTIVE CONJUGATIONS",
+        "time": "Today at 3:02 AM",
+        "audioCues": [
+          {
+            "id": "cue-7",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "SERVER LOCALE OVERRIDDEN: ESPANOL",
+        "avatarUrl": "characters/duo_owl.jpg"
+      },
+      {
+        "id": 8,
+        "author": "Pablo",
+        "content": "HABLA MAS FUERTE SOY UNA GUITARRA",
+        "time": "Today at 3:02 AM",
+        "audioCues": [
+          {
+            "id": "cue-8",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 9,
+        "author": "Hecker",
+        "content": "wait my terminal is turning into a taco truck help",
+        "time": "Today at 3:03 AM",
+        "audioCues": [
+          {
+            "id": "cue-9",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 10,
+        "author": "Skittle",
+        "content": "im using google translate to bypass this",
+        "time": "Today at 3:03 AM",
+        "audioCues": [
+          {
+            "id": "cue-10",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 11,
+        "author": "Duo The Owl",
+        "content": "INTERNET LICENSE REVOKED FOR RELYING ON MACHINES",
+        "time": "Today at 3:03 AM",
+        "audioCues": [
+          {
+            "id": "cue-11",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/duo_owl.jpg"
+      },
+      {
+        "id": 12,
+        "author": "Beluga",
+        "content": "hecker do something!!",
+        "time": "Today at 3:04 AM",
+        "audioCues": [
+          {
+            "id": "cue-12",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 13,
+        "author": "Hecker",
+        "content": "i am trapped inside a flashcard app send water",
+        "time": "Today at 3:04 AM",
+        "audioCues": [
+          {
+            "id": "cue-13",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 14,
+        "author": "Duo The Owl",
+        "content": "YOUR FAMILY WILL ONLY BE RETURNED ONCE YOU CONJUGATE HABER IN 14 TENSES",
+        "time": "Today at 3:04 AM",
+        "audioCues": [
+          {
+            "id": "cue-14",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": true,
+        "typingFrames": 20,
+        "systemAlert": "CRITICAL THREAT: STREAK PROTOCOL ACTIVE",
+        "avatarUrl": "characters/duo_owl.jpg"
+      },
+      {
+        "id": 15,
+        "author": "Beluga",
+        "content": "donde esta la biblioteca senor owl i am literally a cat",
+        "time": "Today at 3:05 AM",
+        "audioCues": [
+          {
+            "id": "cue-15",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "attachmentUrl": "attachments/duolingo_streak_alert.jpg"
+      }
+    ],
+    "durationSeconds": 43.03333333333333,
+    "videoUrl": "https://youtube.com/watch?v=nq-vRWTceVk",
+    "publishAt": "2026-12-19T15:00:00.000Z"
   }
 ]
