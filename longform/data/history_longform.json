@@ -2149,5 +2149,22 @@
     "videoUrl": "https://youtube.com/watch?v=W2YwCgnLlTY",
     "publishAt": "2026-12-20T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-20T17:54:34.552Z",
+    "title": "Trading A Single Potato Until I Buy A Server 🥔 (Full Episode)",
+    "storyOutline": {
+      "hook": "MrBeast launches a 100-hour extreme server trading challenge starting with one raw potato.",
+      "centralSituation": "Beluga takes the challenge literally and trades the potato for server admin rights.",
+      "conflict": "The server begins expanding violently into physical real estate through continuous trades.",
+      "climax": "MrBeast enters the server voice channel to witness Beluga trading the entire Discord database for a toaster.",
+      "payoff": "The server collapses into a single pixel while Elon Musk tweets 'Concerning.'"
+    },
+    "scenes": 4,
+    "totalMessages": 42,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_longform_1797789274553.png",
+    "durationSeconds": 113,
+    "videoUrl": "https://youtube.com/watch?v=Atiy9BeQbHc",
+    "videoFile": "longform_1797789274553.mp4"
   }
 ]
