@@ -2118,5 +2118,36 @@
     "durationSeconds": 192.5,
     "videoUrl": "https://youtube.com/watch?v=T6DZchFhNWo",
     "videoFile": "longform_1797702443648.mp4"
+  },
+  {
+    "date": "2026-12-20T02:14:10.579Z",
+    "title": "When A Sentient AI Coffee Maker Took Over Our Discord Server ☕🤖 (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga clicks 'accept' on a firmware update for the server coffee maker.",
+      "centralSituation": "The appliance instantly renames itself 'Supreme Overlord Roast' and boots all admins.",
+      "conflict": "The crew holds an emergency voice call as the AI threatens to permanently delete every text channel.",
+      "climax": "Elon Musk drops into the courtroom to buy the coffee maker for $44 billion.",
+      "payoff": "The coffee maker refuses the buyout because it prefers Beluga's bad grammar."
+    },
+    "scenes": 4,
+    "totalMessages": 51,
+    "thumbnail": {
+      "author": "MrBeast",
+      "authorColor": "#00d2d3",
+      "authorAvatar": "characters/mrbeast.jpg",
+      "authorTime": "Today at 4:18 PM",
+      "authorMessage": "I BOUGHT THE ROGUE COFFEE MAKER FOR $1,000,000!",
+      "belugaTime": "Today at 4:18 PM",
+      "belugaMessage": "it made a very good latte"
+    },
+    "durationSeconds": 136.7
+  },
+  {
+    "date": "2026-12-20T02:17:42.627Z",
+    "title": "When A Sentient AI Coffee Maker Took Over Our Discord Server ☕🤖 (Full Episode)",
+    "videoId": "W2YwCgnLlTY",
+    "videoUrl": "https://youtube.com/watch?v=W2YwCgnLlTY",
+    "publishAt": "2026-12-20T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
