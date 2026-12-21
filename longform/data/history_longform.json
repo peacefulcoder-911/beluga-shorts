@@ -2166,5 +2166,36 @@
     "durationSeconds": 113,
     "videoUrl": "https://youtube.com/watch?v=Atiy9BeQbHc",
     "videoFile": "longform_1797789274553.mp4"
+  },
+  {
+    "date": "2026-12-21T02:32:02.644Z",
+    "title": "The Leaning Tower of Pisa Ancient Wi-Fi Scandal 🗼 (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga uncovers ancient architectural blueprints showing the Leaning Tower of Pisa was actually a giant Wi-Fi router.",
+      "centralSituation": "The server investigates historical monuments as ancient tech devices.",
+      "conflict": "Elon Musk joins the chat to claim copyright over ancient Wi-Fi towers.",
+      "climax": "Hecker attempts to reboot the tower while the entire server gets blocked by global firewall protocols.",
+      "payoff": "The tower tilts further because someone downloaded too many cat videos."
+    },
+    "scenes": 4,
+    "totalMessages": 60,
+    "thumbnail": {
+      "author": "Elon Musk",
+      "authorColor": "#ffffff",
+      "authorAvatar": "characters/elon.jpg",
+      "authorTime": "Today at 4:18 PM",
+      "authorMessage": "Concerning. Pisa is now $8 a month for signal.",
+      "belugaTime": "Today at 4:18 PM",
+      "belugaMessage": "i cannot afford wi fi"
+    },
+    "durationSeconds": 162.7
+  },
+  {
+    "date": "2026-12-21T02:35:11.738Z",
+    "title": "The Leaning Tower of Pisa Ancient Wi-Fi Scandal 🗼 (Full Episode)",
+    "videoId": "d8KfKUhfgqg",
+    "videoUrl": "https://youtube.com/watch?v=d8KfKUhfgqg",
+    "publishAt": "2026-12-21T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
