@@ -2245,5 +2245,22 @@
     "videoUrl": "https://youtube.com/watch?v=KSU0K7CuKOg",
     "publishAt": "2026-12-22T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-22T19:59:52.515Z",
+    "title": "The Mona Lisa Secret Beluga Discovered... 🖼️ (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga finds a weird pixelated receipt hidden behind the Mona Lisa smile in the server art channel.",
+      "centralSituation": "The server joins a voice call to investigate if Leonardo da Vinci invented modern dial-up internet.",
+      "conflict": "Elon Musk enters the courtroom demanding $8 for historic image rights and threatens to delete Italy.",
+      "climax": "Hecker hacks the Louvre mainframe and reveals that the Mona Lisa is actually an ancient Discord moderator screen.",
+      "payoff": "Beluga gets banned for changing Da Vinci's profile picture to a crying cat."
+    },
+    "scenes": 4,
+    "totalMessages": 65,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1797969588181.jpg",
+    "durationSeconds": 174.1,
+    "videoUrl": "https://youtube.com/watch?v=0cRzF57zYLE",
+    "videoFile": "longform_1797969592517.mp4"
   }
 ]
