@@ -2214,5 +2214,36 @@
     "durationSeconds": 135.1,
     "videoUrl": "https://youtube.com/watch?v=ZBxPcikrr04",
     "videoFile": "longform_1797889705950.mp4"
+  },
+  {
+    "date": "2026-12-22T04:10:33.237Z",
+    "title": "When A Portal To Year 3000 Opened In Our Discord Server ⏳ (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga discovers a glowing mysterious coordinate file sent at exactly 3:00 AM.",
+      "centralSituation": "The server logs into voice chat to investigate a weird humming sound emanating from the server bot logs.",
+      "conflict": "Elon Musk joins the server claiming the file is a quantum temporal breach and demands admin rights over time itself.",
+      "climax": "A massive temporal distortion resets everyone's messages to exactly three years in the past.",
+      "payoff": "Beluga tries to undo the time travel by unplugging his glowing mouse."
+    },
+    "scenes": 4,
+    "totalMessages": 71,
+    "thumbnail": {
+      "author": "Elon Musk",
+      "authorColor": "#7289da",
+      "authorAvatar": "characters/elon.jpg",
+      "authorTime": "Today at 3:03 AM",
+      "authorMessage": "Concerning. spacetime integrity is dropping.",
+      "belugaTime": "Today at 3:03 AM",
+      "belugaMessage": "is spacetime edible"
+    },
+    "durationSeconds": 189.2
+  },
+  {
+    "date": "2026-12-22T04:15:31.234Z",
+    "title": "When A Portal To Year 3000 Opened In Our Discord Server ⏳ (Full Episode)",
+    "videoId": "KSU0K7CuKOg",
+    "videoUrl": "https://youtube.com/watch?v=KSU0K7CuKOg",
+    "publishAt": "2026-12-22T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
