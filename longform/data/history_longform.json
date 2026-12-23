@@ -2262,5 +2262,36 @@
     "durationSeconds": 174.1,
     "videoUrl": "https://youtube.com/watch?v=0cRzF57zYLE",
     "videoFile": "longform_1797969592517.mp4"
+  },
+  {
+    "date": "2026-12-23T03:35:44.721Z",
+    "title": "The Great $1,000,000 Discord Cat Food Catastrophe ⚖️ (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga accidentally buys a million dollars worth of gourmet cat food using the server treasury.",
+      "centralSituation": "MrBeast enters the server and establishes a high-stakes million dollar tribunal trial.",
+      "conflict": "The server splits into a chaotic court trial with wild accusations flying everywhere.",
+      "climax": "Hecker hacks the tribunal mainframe and exposes a bizarre secret conspiracy.",
+      "payoff": "MrBeast awards the million dollars to Pablo for eating the physical evidence."
+    },
+    "scenes": 4,
+    "totalMessages": 70,
+    "thumbnail": {
+      "author": "MrBeast",
+      "authorColor": "#00d2d3",
+      "authorAvatar": "characters/mrbeast.jpg",
+      "authorTime": "Today at 4:18 PM",
+      "authorMessage": "Whoever wins this Discord court case gets $1,000,000 CASH!",
+      "belugaTime": "Today at 4:18 PM",
+      "belugaMessage": "i only bought organic tuna i swear"
+    },
+    "durationSeconds": 171.8
+  },
+  {
+    "date": "2026-12-23T03:39:31.999Z",
+    "title": "The Great $1,000,000 Discord Cat Food Catastrophe ⚖️ (Full Episode)",
+    "videoId": "HmP2FJCN3_8",
+    "videoUrl": "https://youtube.com/watch?v=HmP2FJCN3_8",
+    "publishAt": "2026-12-23T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
