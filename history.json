@@ -128128,5 +128128,371 @@
     "durationSeconds": 57.666666666666664,
     "videoUrl": "https://youtube.com/watch?v=0wZB3kKeqXE",
     "publishAt": "2026-12-24T15:00:00.000Z"
+  },
+  {
+    "date": "2026-12-24T14:59:33.781Z",
+    "title": "MrBeast Put Us In A $1,000,000 Discord Call (Part 99) (Part 73) 💀",
+    "archetype": "trending_internet_culture",
+    "trendingTopic": "mrbeast_100_days_discord",
+    "category": "internet_culture",
+    "headline": "MrBeast Announces $1,000,000 Last-To-Leave Discord Challenge",
+    "hookHeadline": "MRBEAST JUST TRAPPED US IN A $1,000,000 DISCORD CALL 💀",
+    "storyOutline": {
+      "hook": "MrBeast traps everyone in a voice call where the last to leave wins $1 million.",
+      "centralSituation": "MrBeast joins the voice channel: the last person to disconnect wins $1,000,000. But every 10 seconds, he makes the call more unbearable.",
+      "characterMotivations": {
+        "Beluga": "Wants the prize money to buy catnip",
+        "Skittle": "Warns everyone it is a psychological torture chamber"
+      },
+      "conflict": "The trending event spiraled completely out of hand",
+      "escalationStages": [
+        "MrBeast plays ear-piercing elevator jazz music directly into the microphone at 200% volume.",
+        "Hecker uses an auto-stay bot script, but MrBeast counter-offers Hecker $50,000 to betray Beluga instantly.",
+        "Pablo starts reciting 400 lines of ancient Spanish poetry without taking a single breath."
+      ],
+      "climax": "Beluga's mouse battery dies right as MrBeast asks the final trivia question.",
+      "payoff": "Beluga accidentally leaves the call because he sneezed and smashed his head on the Escape key."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "MRBEAST JUST TRAPPED US IN A $1,000,000 DISCORD CALL 💀",
+      "hookThumbnailUrl": "trending/trending_mrbeast_challenge.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "MrBeast",
+    "attachment": "attachments/mrbeast_cash_briefcase.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Beluga",
+        "content": "guys why is jimmy here",
+        "time": "Today at 4:12 PM",
+        "audioCues": [
+          {
+            "id": "c1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_mrbeast_challenge.jpg",
+        "hookHeadline": "MRBEAST JUST TRAPPED US IN A $1,000,000 DISCORD CALL 💀"
+      },
+      {
+        "id": 2,
+        "author": "Skittle",
+        "content": "beluga DO NOT join that voice channel",
+        "time": "Today at 4:12 PM",
+        "audioCues": [
+          {
+            "id": "c2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "MrBeast",
+        "content": "WELCOME GUYS! Last person to disconnect from this Discord call wins ONE MILLION DOLLARS!",
+        "time": "Today at 4:13 PM",
+        "audioCues": [
+          {
+            "id": "c3",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/mrbeast.jpg"
+      },
+      {
+        "id": 4,
+        "author": "Beluga",
+        "content": "lets go i am getting that money",
+        "time": "Today at 4:13 PM",
+        "audioCues": [
+          {
+            "id": "c4",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 5,
+        "author": "MrBeast",
+        "content": "I literally put 100,000 hidden traps in this server and I gave 10,000 personal friends free nitro just to spam airhorns!",
+        "time": "Today at 4:14 PM",
+        "audioCues": [
+          {
+            "id": "c5",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/mrbeast.jpg"
+      },
+      {
+        "id": 6,
+        "author": "Admin",
+        "content": "RULE 4: NO MILLIONAIRE PHILANTHROPISTS IN #GENERAL",
+        "time": "Today at 4:14 PM",
+        "audioCues": [
+          {
+            "id": "c6",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 7,
+        "author": "MrBeast",
+        "content": "I just bought Discord's entire server hosting infrastructure for fun. Nobody is leaving!",
+        "time": "Today at 4:15 PM",
+        "audioCues": [
+          {
+            "id": "c7",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "CRITICAL SERVER OVERHEAT",
+        "avatarUrl": "characters/mrbeast.jpg"
+      },
+      {
+        "id": 8,
+        "author": "Skittle",
+        "content": "wait my eardrums are bleeding",
+        "time": "Today at 4:15 PM",
+        "audioCues": [
+          {
+            "id": "c8",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 9,
+        "author": "Beluga",
+        "content": "why is elevator jazz playing at 200 percent volume",
+        "time": "Today at 4:15 PM",
+        "audioCues": [
+          {
+            "id": "c9",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 10,
+        "author": "Hecker",
+        "content": "running auto-stay bot script. my ping is 1ms.",
+        "time": "Today at 4:16 PM",
+        "audioCues": [
+          {
+            "id": "c10",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 11,
+        "author": "MrBeast",
+        "content": "Hecker, I will wire you $50,000 right now if you kick Beluga out of the call.",
+        "time": "Today at 4:16 PM",
+        "audioCues": [
+          {
+            "id": "c11",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/mrbeast.jpg"
+      },
+      {
+        "id": 12,
+        "author": "Hecker",
+        "content": "deal. farewell beluga.",
+        "time": "Today at 4:16 PM",
+        "audioCues": [
+          {
+            "id": "c12",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 13,
+        "author": "Beluga",
+        "content": "BRO WHAT",
+        "time": "Today at 4:17 PM",
+        "audioCues": [
+          {
+            "id": "c13",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 14,
+        "author": "Pablo",
+        "content": "en un lugar de la mancha de cuyo nombre no quiero acordarme...",
+        "time": "Today at 4:17 PM",
+        "audioCues": [
+          {
+            "id": "c14",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 15,
+        "author": "MrBeast",
+        "content": "Look at this briefcase of cash sitting right on my desk! Anyone want it?",
+        "time": "Today at 4:18 PM",
+        "audioCues": [
+          {
+            "id": "c15",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/mrbeast.jpg"
+      },
+      {
+        "id": 16,
+        "author": "Beluga",
+        "content": "i need that cash for rent",
+        "time": "Today at 4:18 PM",
+        "audioCues": [
+          {
+            "id": "c16",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "attachmentUrl": "attachments/mrbeast_cash_briefcase.jpg"
+      },
+      {
+        "id": 17,
+        "author": "MrBeast",
+        "content": "Final question: What color is my Lamborghini?",
+        "time": "Today at 4:19 PM",
+        "audioCues": [
+          {
+            "id": "c17",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 20,
+        "systemAlert": "",
+        "avatarUrl": "characters/mrbeast.jpg"
+      },
+      {
+        "id": 18,
+        "author": "Beluga",
+        "content": "IT IS RED",
+        "time": "Today at 4:19 PM",
+        "audioCues": [
+          {
+            "id": "c18",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 19,
+        "author": "Skittle",
+        "content": "beluga your mouse battery just died",
+        "time": "Today at 4:19 PM",
+        "audioCues": [
+          {
+            "id": "c19",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 20,
+        "author": "Beluga",
+        "content": "oh no i sneezed and smashed my head on the escape key",
+        "time": "Today at 4:20 PM",
+        "audioCues": [
+          {
+            "id": "c20",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      }
+    ],
+    "durationSeconds": 57.63333333333333,
+    "videoUrl": "https://youtube.com/watch?v=o1AJRLz6wLo"
   }
 ]
