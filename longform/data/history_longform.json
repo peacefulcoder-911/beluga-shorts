@@ -2341,5 +2341,22 @@
     "videoUrl": "https://youtube.com/watch?v=0VJRFq_yN7o",
     "publishAt": "2026-12-24T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-24T19:38:22.417Z",
+    "title": "The $1,000,000 Discord Tribunal Trial of Pablo ⚖️ (Full Episode)",
+    "storyOutline": {
+      "hook": "MrBeast enters the server offering a $1,000,000 prize for the winner of an ultimate Discord courtroom tribunal.",
+      "centralSituation": "Pablo is put on trial for an utterly ridiculous internet crime involving server emojis and rubber ducks.",
+      "conflict": "The server splits into opposing legal teams while Admin threatens immediate ban hammers.",
+      "climax": "Hecker hacks the courtroom database to reveal a surprising piece of forged digital evidence.",
+      "payoff": "MrBeast awards the million dollars to an unexpected participant."
+    },
+    "scenes": 4,
+    "totalMessages": 55,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1798141098805.jpg",
+    "durationSeconds": 135.2,
+    "videoUrl": "https://youtube.com/watch?v=HiJVvmio8Xc",
+    "videoFile": "longform_1798141102419.mp4"
   }
 ]
