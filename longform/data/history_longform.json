@@ -2310,5 +2310,36 @@
     "durationSeconds": 105,
     "videoUrl": "https://youtube.com/watch?v=wY39lq8-UVg",
     "videoFile": "longform_1798054854509.mp4"
+  },
+  {
+    "date": "2026-12-24T03:40:14.439Z",
+    "title": "The $500,000 100-Hour Extreme Discord Silence Challenge 🤫 (Full Episode)",
+    "storyOutline": {
+      "hook": "MrBeast enters the server with a $500,000 cash prize for whoever can maintain absolute silence for 100 hours.",
+      "centralSituation": "The entire server enters a high-stakes staring contest using only their typing indicators.",
+      "conflict": "Beluga misinterprets the challenge rules completely and types a massive keyboard smash right at hour 99.",
+      "climax": "A frantic emergency voice call erupts as Hecker tries to hack time itself to erase Beluga's message.",
+      "payoff": "MrBeast awards the entire prize pool to Pablo for eating his keyboard instead."
+    },
+    "scenes": 4,
+    "totalMessages": 52,
+    "thumbnail": {
+      "author": "MrBeast",
+      "authorColor": "#ff4757",
+      "authorAvatar": "characters/mrbeast.jpg",
+      "authorTime": "Today at 3:15 PM",
+      "authorMessage": "Last person to send a message wins $500,000!",
+      "belugaTime": "Today at 3:15 PM",
+      "belugaMessage": "is that real money"
+    },
+    "durationSeconds": 131
+  },
+  {
+    "date": "2026-12-24T03:42:36.023Z",
+    "title": "The $500,000 100-Hour Extreme Discord Silence Challenge 🤫 (Full Episode)",
+    "videoId": "0VJRFq_yN7o",
+    "videoUrl": "https://youtube.com/watch?v=0VJRFq_yN7o",
+    "publishAt": "2026-12-24T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
