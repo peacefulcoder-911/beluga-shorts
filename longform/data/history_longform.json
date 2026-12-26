@@ -2406,5 +2406,36 @@
     "durationSeconds": 113.9,
     "videoUrl": "https://youtube.com/watch?v=6pD9Z_c-Rmk",
     "videoFile": "longform_1798226728558.mp4"
+  },
+  {
+    "date": "2026-12-26T03:22:25.591Z",
+    "title": "George Washington's Secret Wooden Teeth Conspiracy 🦷 (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga finds a weird historical blueprint in #general about George Washington's teeth.",
+      "centralSituation": "The server joins a voice call to analyze the dental architecture of the first US president.",
+      "conflict": "Federal law enforcement and Elon Musk barge in demanding the classified molar files.",
+      "climax": "Hecker plugs the molar drive into the server mainframe, causing total system reboot.",
+      "payoff": "The server becomes a colonial plantation run by sentient dental floss."
+    },
+    "scenes": 4,
+    "totalMessages": 39,
+    "thumbnail": {
+      "author": "MrBeast",
+      "authorColor": "#00d2d3",
+      "authorAvatar": "characters/mrbeast.jpg",
+      "authorTime": "Today at 4:18 PM",
+      "authorMessage": "I SPENT $1,000,000 FINDING GEORGE WASHINGTON'S MISSING MOLAR!",
+      "belugaTime": "Today at 4:18 PM",
+      "belugaMessage": "i think my teeth are missing too"
+    },
+    "durationSeconds": 104.6
+  },
+  {
+    "date": "2026-12-26T03:25:10.913Z",
+    "title": "George Washington's Secret Wooden Teeth Conspiracy 🦷 (Full Episode)",
+    "videoId": "sSHjJD3PZB8",
+    "videoUrl": "https://youtube.com/watch?v=sSHjJD3PZB8",
+    "publishAt": "2026-12-26T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
