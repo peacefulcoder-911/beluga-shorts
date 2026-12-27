@@ -134373,5 +134373,355 @@
     ],
     "durationSeconds": 43.96666666666667,
     "videoUrl": "https://youtube.com/watch?v=oAi613LPQ78"
+  },
+  {
+    "date": "2026-12-27T19:55:39.769Z",
+    "title": "Valve Banned Hecker's $10,000 Steam Account (Part 39) 💀",
+    "archetype": "trending_gaming",
+    "trendingTopic": "steam_account_ban_10k",
+    "category": "gaming",
+    "headline": "Gabe Newell Personally Bans 50,000 Cheaters in Steam Purge",
+    "hookHeadline": "GABE NEWELL JUST BANNED HECKER ON STEAM 💀",
+    "storyOutline": {
+      "hook": "Gabe Newell enters the chat right as Hecker's multi-thousand dollar inventory vanishes into thin air.",
+      "centralSituation": "Hecker gets hit with a direct VAC ban on his 15-year-old Steam account with 4,000 games because Beluga tried installing a free V-Bucks cheat.",
+      "characterMotivations": {
+        "Beluga": "Wanted free V-Bucks for a virtual cat hat",
+        "Skittle": "Panics as digital assets burn",
+        "Hecker": "Attempts corporate cyber warfare against Valve headquarters",
+        "Lord Gabe": "Enforces digital law with absolute fiscal authority"
+      },
+      "conflict": "Valve's automated and manual purge systems target the entire server.",
+      "escalationStages": [
+        "Gabe Newell enters general chat declaring that summer discounts do not apply to server rules.",
+        "Hecker attempts to counter-hack Valve HQ, but Steam automatically charges Hecker's card for 80 copies of Bad Rats.",
+        "Skittle points out that Beluga's only game was Purble Place which was also uninstalled."
+      ],
+      "climax": "Gabe Newell converts Hecker's entire CS:GO skin inventory into virtual trading cards of Pablo.",
+      "payoff": "Beluga asks if he can appeal the ban by trading three half-eaten Doritos."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "GABE NEWELL JUST BANNED HECKER ON STEAM 💀",
+      "hookThumbnailUrl": "trending/trending_steam_ban.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "Lord Gabe",
+    "attachment": "attachments/steam_vac_ban_proof.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Beluga",
+        "content": "i just wanted free vbucks for my cat",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "c1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_steam_ban.jpg",
+        "hookHeadline": "GABE NEWELL JUST BANNED HECKER ON STEAM 💀"
+      },
+      {
+        "id": 2,
+        "author": "Skittle",
+        "content": "BELUGA WHAT DID YOU DO",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "c2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "Hecker",
+        "content": "my steam account...",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "c3",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 18,
+        "systemAlert": ""
+      },
+      {
+        "id": 4,
+        "author": "Hecker",
+        "content": "it's gone. 4,000 games. gone.",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "c4",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 5,
+        "author": "Admin",
+        "content": "RULE 42: NO FREE V-BUCKS GENERATORS IN #GENERAL",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "c5",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 6,
+        "author": "Skittle",
+        "content": "bro he had a $10,000 inventory",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "c6",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 7,
+        "author": "Beluga",
+        "content": "was it shiny?",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "c7",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 8,
+        "author": "Lord Gabe",
+        "content": "Summer sales do not apply to server rules.",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "c8",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 20,
+        "systemAlert": "VALVE CORPORATION JOINED THE CHAT",
+        "avatarUrl": "characters/gabe_valve.jpg"
+      },
+      {
+        "id": 9,
+        "author": "Hecker",
+        "content": "i'm rerouting the mainframe to DDOs valve headquarters right now",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "c9",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 10,
+        "author": "Lord Gabe",
+        "content": "Counter-attack initiated. Enjoy your 80 copies of Bad Rats.",
+        "time": "Today at 3:17 PM",
+        "audioCues": [
+          {
+            "id": "c10",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/gabe_valve.jpg"
+      },
+      {
+        "id": 11,
+        "author": "Hecker",
+        "content": "WAIT NO MY CREDIT CARD",
+        "time": "Today at 3:17 PM",
+        "audioCues": [
+          {
+            "id": "c11",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 12,
+        "author": "Skittle",
+        "content": "HECKER NO",
+        "time": "Today at 3:17 PM",
+        "audioCues": [
+          {
+            "id": "c12",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 13,
+        "author": "Pablo",
+        "content": "i traded my soul for a digital potato",
+        "time": "Today at 3:18 PM",
+        "audioCues": [
+          {
+            "id": "c13",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 14,
+        "author": "Lord Gabe",
+        "content": "View attachment: steam_vac_notice",
+        "time": "Today at 3:18 PM",
+        "audioCues": [
+          {
+            "id": "c14",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": "VAC BAN PERMANENT",
+        "avatarUrl": "characters/gabe_valve.jpg"
+      },
+      {
+        "id": 15,
+        "author": "Skittle",
+        "content": "bro the only game beluga even owned was Purble Place",
+        "time": "Today at 3:18 PM",
+        "audioCues": [
+          {
+            "id": "c15",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "attachmentUrl": "attachments/steam_vac_ban_proof.jpg"
+      },
+      {
+        "id": 16,
+        "author": "Beluga",
+        "content": "they uninstalled my bakery game too??",
+        "time": "Today at 3:19 PM",
+        "audioCues": [
+          {
+            "id": "c16",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 17,
+        "author": "Lord Gabe",
+        "content": "All CS:GO skins have been converted into Pablo trading cards.",
+        "time": "Today at 3:19 PM",
+        "audioCues": [
+          {
+            "id": "c17",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/gabe_valve.jpg"
+      },
+      {
+        "id": 18,
+        "author": "Hecker",
+        "content": "THIS IS WORSE THAN DIAL UP",
+        "time": "Today at 3:19 PM",
+        "audioCues": [
+          {
+            "id": "c18",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 19,
+        "author": "Beluga",
+        "content": "can i appeal the ban by trading three half eaten doritos?",
+        "time": "Today at 3:20 PM",
+        "audioCues": [
+          {
+            "id": "c19",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      }
+    ],
+    "durationSeconds": 49.1,
+    "videoUrl": "https://youtube.com/watch?v=239nuyPXOaY"
   }
 ]
