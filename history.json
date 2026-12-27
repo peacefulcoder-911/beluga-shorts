@@ -133065,5 +133065,995 @@
     ],
     "durationSeconds": 57.63333333333333,
     "videoUrl": "https://youtube.com/watch?v=Kr9327nLnHo"
+  },
+  {
+    "date": "2026-12-27T02:43:40.075Z",
+    "title": "Hecker Plugged In An RTX 5090 (Part 20) 💀",
+    "archetype": "trending_tech_ai",
+    "trendingTopic": "rtx_5090_power_grid",
+    "category": "tech_ai",
+    "headline": "Nvidia RTX 5090 Melts Neighborhood Power Grids",
+    "hookHeadline": "BRO PLUGGED IN AN RTX 5090 AND THE CITY WENT DARK 💀",
+    "storyOutline": {
+      "hook": "Hecker plugs in the brand new RTX 5090 and immediately fries the regional power grid.",
+      "centralSituation": "Hecker finally gets a brand new RTX 5090 GPU and turns it on to play Minecraft at 10,000 FPS, instantly dimming the streetlights in three neighboring states.",
+      "characterMotivations": {
+        "Beluga": "Wants to download heavy files instantly",
+        "Skittle": "Warns about impending neighborhood blackout"
+      },
+      "conflict": "The massive power draw causes a city-wide electrical collapse and attracts Nvidia's CEO.",
+      "escalationStages": [
+        "Jensen Huang joins the voice call congratulating Hecker on buying more GPUs, while Hecker's room temperature hits 400 degrees.",
+        "Admin reports that the server lag is reaching 99,999 ms ping.",
+        "Pablo announces that his toaster in Mexico just started running Cyberpunk 2077 through the shared Wi-Fi."
+      ],
+      "climax": "The local electrical substation launches into low Earth orbit as a makeshift jet turbine.",
+      "payoff": "Beluga asks if he can fry bacon directly on the heat sink while downloading Shrek 2 in 8K."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "BRO PLUGGED IN AN RTX 5090 AND THE CITY WENT DARK 💀",
+      "hookThumbnailUrl": "trending/trending_rtx_5090.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "Jensen Huang",
+    "attachment": "attachments/melted_power_meter.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Beluga",
+        "content": "hey hecker did your new graphics card arrive",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_rtx_5090.jpg",
+        "hookHeadline": "BRO PLUGGED IN AN RTX 5090 AND THE CITY WENT DARK 💀"
+      },
+      {
+        "id": 2,
+        "author": "Hecker",
+        "content": "RTX 5090 IS INSTALLED.",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "Skittle",
+        "content": "wait why did my ceiling fan just start spinning backwards",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-3",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 4,
+        "author": "Beluga",
+        "content": "turn on minecraft let us see the fps",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-4",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 5,
+        "author": "Hecker",
+        "content": "LAUNCHING AT 10,000 FPS.",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-5",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 18,
+        "systemAlert": "CRITICAL POWER SURGE DETECTED"
+      },
+      {
+        "id": 6,
+        "author": "Admin",
+        "content": "WARNING: SERVER LATENCY IS AT 99,999 MS PING.",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-6",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 7,
+        "author": "Skittle",
+        "content": "bro the entire street just lost power",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-7",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 8,
+        "author": "Pablo",
+        "content": "my toaster in mexico is running cyberpunk 2077 now",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-8",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 9,
+        "author": "Beluga",
+        "content": "wow very efficient",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-9",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 10,
+        "author": "Jensen Huang",
+        "content": "The more you buy, the more you save.",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-10",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/jensen_huang.jpg"
+      },
+      {
+        "id": 11,
+        "author": "Jensen Huang",
+        "content": "Fantastic job pulling 1.21 gigawatts through a residential outlet.",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-11",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/jensen_huang.jpg"
+      },
+      {
+        "id": 12,
+        "author": "Hecker",
+        "content": "MY ROOM TEMPERATURE IS 400 DEGREES.",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-12",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 13,
+        "author": "Skittle",
+        "content": "UNPLUG IT RIGHT NOW",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-13",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 14,
+        "author": "Hecker",
+        "content": "LOOK AT MY ELECTRIC METER.",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-14",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 15,
+        "author": "Admin",
+        "content": "THE LOCAL SUBSTATION JUST TOOK OFF LIKE A ROCKET SHIP.",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-15",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": true,
+        "systemAlert": "SUBSTATION LAUNCHED INTO ORBIT",
+        "attachmentUrl": "attachments/melted_power_meter.jpg",
+        "typingFrames": 0
+      },
+      {
+        "id": 16,
+        "author": "Beluga",
+        "content": "can i fry bacon directly on the heat sink while downloading shrek 2 in 8k",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-16",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      }
+    ],
+    "durationSeconds": 43.96666666666667,
+    "videoUrl": "https://youtube.com/watch?v=oyjKZ27MTSs",
+    "publishAt": "2026-12-27T07:30:00.000Z"
+  },
+  {
+    "date": "2026-12-27T02:46:06.204Z",
+    "title": "I AM STEVE Joined The Voice Channel ️ (Part 66) 💀",
+    "archetype": "trending_gaming",
+    "trendingTopic": "minecraft_movie_steve",
+    "category": "gaming",
+    "headline": "Minecraft Movie Viral Meme Takes Over Discord",
+    "hookHeadline": "I AM STEVE JUST JOINED OUR DISCORD VOICE CALL 💀",
+    "storyOutline": {
+      "hook": "Steve from the live-action Minecraft movie joins Beluga's voice call and insists physical reality is now made of 1-meter voxel cubes.",
+      "centralSituation": "Steve joins the voice channel and immediately starts turning everything into cubic blocks.",
+      "characterMotivations": {
+        "Beluga": "Wants to test building blocks with his mom's jewelry",
+        "Skittle": "Panics as his bedroom door turns into unmineable bedrock",
+        "Hecker": "Fails to ban Steve because a wooden fence post blocks the command"
+      },
+      "conflict": "The entire server's physics engine has been replaced by Minecraft crafting mechanics.",
+      "escalationStages": [
+        "Steve only communicates using dramatic announcements of his own identity.",
+        "Hecker's kick command is completely blocked by a placed wooden fence post.",
+        "Skittle discovers his physical surroundings are entirely solid bedrock."
+      ],
+      "climax": "A Creeper hiss echoes across all Discord audio headsets simultaneously.",
+      "payoff": "Beluga asks if he can craft diamond armor out of his mom's expensive wedding ring."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "I AM STEVE JUST JOINED OUR DISCORD VOICE CALL 💀",
+      "hookThumbnailUrl": "trending/trending_minecraft_steve.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "Steve",
+    "attachment": "attachments/minecraft_crafting_evidence.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Beluga",
+        "content": "guys why is my desk shaped like a square",
+        "time": "Today at 3:12 PM",
+        "audioCues": [
+          {
+            "id": "cue-1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_minecraft_steve.jpg",
+        "hookHeadline": "I AM STEVE JUST JOINED OUR DISCORD VOICE CALL 💀"
+      },
+      {
+        "id": 2,
+        "author": "Skittle",
+        "content": "Beluga what are you talking about",
+        "time": "Today at 3:12 PM",
+        "audioCues": [
+          {
+            "id": "cue-2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "Beluga",
+        "content": "it has black outlines and my coffee cup is a cube",
+        "time": "Today at 3:12 PM",
+        "audioCues": [
+          {
+            "id": "cue-3",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 4,
+        "author": "Hecker",
+        "content": "checking server logs. someone joined the voice channel.",
+        "time": "Today at 3:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-4",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 15,
+        "systemAlert": "VOICE CHANNEL CONNECTION OVERRIDE"
+      },
+      {
+        "id": 5,
+        "author": "Steve",
+        "content": "I... AM STEVE.",
+        "time": "Today at 3:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-5",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/steve_jack_black.jpg"
+      },
+      {
+        "id": 6,
+        "author": "Skittle",
+        "content": "WAIT WHY IS JACK BLACK IN OUR DISCORD",
+        "time": "Today at 3:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-6",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 7,
+        "author": "Steve",
+        "content": "ANYTHING CAN BE BUILT HERE.",
+        "time": "Today at 3:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-7",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/steve_jack_black.jpg"
+      },
+      {
+        "id": 8,
+        "author": "Hecker",
+        "content": "initiating permanent ban hammer right now",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-8",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 9,
+        "author": "Steve",
+        "content": "I... AM STEVE.",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-9",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/steve_jack_black.jpg"
+      },
+      {
+        "id": 10,
+        "author": "Hecker",
+        "content": "BRO WHAT. HE PLACED A WOODEN FENCE POST AND BLOCKED MY BAN COMMAND",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-10",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "COMMAND BLOCKED BY OAK FENCE"
+      },
+      {
+        "id": 11,
+        "author": "Skittle",
+        "content": "WHAT DOES THAT EVEN MEAN",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-11",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 12,
+        "author": "Skittle",
+        "content": "WAIT MY BEDROOM DOOR JUST TURNED INTO A SOLID BLOCK OF BEDROCK",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-12",
+            "horror_hit": true
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 13,
+        "author": "Admin",
+        "content": "RULE 4: NO UNPERMITTED GEOLOGICAL TRANSFORMATIONS IN GENERAL",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-13",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 14,
+        "author": "Beluga",
+        "content": "look at breakfast",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-14",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 15,
+        "author": "Beluga",
+        "attachment": {
+          "slug": "square_egg_inventory",
+          "imagePrompt": "Discord chat image of a pixelated cubic fried egg placed on a crafting table with Minecraft UI icons"
+        },
+        "content": "i made a square fried egg",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-15",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 16,
+        "author": "Steve",
+        "content": "CRAFTING TABLE SUPERIORITY.",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-16",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/steve_jack_black.jpg",
+        "attachmentUrl": "attachments/minecraft_crafting_evidence.jpg"
+      },
+      {
+        "id": 17,
+        "author": "Skittle",
+        "content": "UNPLUG YOUR ROUTER RIGHT NOW",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-17",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 18,
+        "author": "Hecker",
+        "content": "AUDIO DRIVERS ARE CORRUPTING",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-18",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "SSSSSsssss..."
+      },
+      {
+        "id": 19,
+        "author": "Beluga",
+        "content": "hey guys why is there a green guy making a ticking noise in my headset",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-19",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": "BOOM"
+      },
+      {
+        "id": 20,
+        "author": "Beluga",
+        "content": "can I craft diamond armor out of my mom's expensive wedding ring",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-20",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      }
+    ],
+    "durationSeconds": 52.56666666666667,
+    "videoUrl": "https://youtube.com/watch?v=4t-2k45qmys",
+    "publishAt": "2026-12-27T11:30:00.000Z"
+  },
+  {
+    "date": "2026-12-27T02:48:22.978Z",
+    "title": "Mark Zuckerberg Infiltrated Our DMs ️ (Part 2) 💀",
+    "archetype": "trending_internet_culture",
+    "trendingTopic": "mark_zuckerberg_metaverse_dm",
+    "category": "internet_culture",
+    "headline": "Meta AI & Smart Glasses Spark Privacy Controversy",
+    "hookHeadline": "MARK ZUCKERBERG JUST JOINED OUR PRIVATE DISCORD SERVER 💀",
+    "storyOutline": {
+      "hook": "Mark Zuckerberg suddenly joins the private Discord server through Meta Ray-Ban smart glasses.",
+      "centralSituation": "Mark Zuckerberg appears in the Discord server through Meta Ray-Ban smart glasses, politely taking notes on everything Beluga eats.",
+      "characterMotivations": {
+        "Beluga": "Wants to know if the glasses can find hidden snacks.",
+        "Skittle": "Panics over total privacy breach.",
+        "Hecker": "Tries to hack Zuckerberg and fails instantly."
+      },
+      "conflict": "Meta AI and smart glasses spark an intense privacy controversy in the chat.",
+      "escalationStages": [
+        "Zuckerberg reveals he knows Beluga's exact heart rate when Skittle sends a scary cat photo.",
+        "Hecker tries to DDOS Zuckerberg, but Zuckerberg just blinks in binary and purchases Hecker's internet provider.",
+        "Admin Lester asks for an interview at Meta, and Zuckerberg offers him a virtual barbecue in Horizon Worlds."
+      ],
+      "climax": "Zuckerberg offers Beluga unlimited VR cheese in exchange for his legal soul.",
+      "payoff": "Beluga asks if the smart glasses have an x-ray filter to find where his mom hid the Halloween candy."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "MARK ZUCKERBERG JUST JOINED OUR PRIVATE DISCORD SERVER 💀",
+      "hookThumbnailUrl": "trending/trending_zuckerberg_meta.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "Mark Zuckerberg",
+    "attachment": "attachments/zuck_ad_telemetry.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Beluga",
+        "content": "just got these new smart glasses so i can stream my cereal eating",
+        "time": "Today at 3:12 PM",
+        "audioCues": [
+          {
+            "id": "cue-1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_zuckerberg_meta.jpg",
+        "hookHeadline": "MARK ZUCKERBERG JUST JOINED OUR PRIVATE DISCORD SERVER 💀"
+      },
+      {
+        "id": 2,
+        "author": "Skittle",
+        "content": "beluga WHY is there a live video stream of your kitchen in the general channel",
+        "time": "Today at 3:12 PM",
+        "audioCues": [
+          {
+            "id": "cue-2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "Beluga",
+        "content": "it has great angles",
+        "time": "Today at 3:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-3",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 4,
+        "author": "Mark Zuckerberg",
+        "content": "Fascinating data ingestion. Your crunch frequency is optimal, Beluga.",
+        "time": "Today at 3:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-4",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 15,
+        "systemAlert": "",
+        "avatarUrl": "characters/mark_zuckerberg.jpg"
+      },
+      {
+        "id": 5,
+        "author": "Skittle",
+        "content": "WHO INVITED ZUCK??",
+        "time": "Today at 3:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-5",
+            "type": "notification"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 6,
+        "author": "Mark Zuckerberg",
+        "content": "Nobody invited me. I was already rendering inside your optical nerve via the Meta Ray-Ban ecosystem.",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-6",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/mark_zuckerberg.jpg"
+      },
+      {
+        "id": 7,
+        "author": "Beluga",
+        "content": "can you buy me more milk",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-7",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 8,
+        "author": "Mark Zuckerberg",
+        "content": "I already know your exact heart rate spiked to 142 bpm when Skittle sent that scary cat photo three minutes ago.",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-8",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 20,
+        "systemAlert": "",
+        "avatarUrl": "characters/mark_zuckerberg.jpg"
+      },
+      {
+        "id": 9,
+        "author": "Hecker",
+        "content": "not on my watch. executing terminal override to purge your mainframe",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-9",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 10,
+        "author": "Mark Zuckerberg",
+        "content": "[Blinks in binary code]",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-10",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "CRITICAL: ISP OWNERSHIP TRANSFERRED TO META",
+        "avatarUrl": "characters/mark_zuckerberg.jpg"
+      },
+      {
+        "id": 11,
+        "author": "Hecker",
+        "content": "wait why does my router say Meta Home Fiber Supreme",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-11",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 12,
+        "author": "Mark Zuckerberg",
+        "content": "I have just purchased your internet provider. Your ping is now managed by my personal algorithms.",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-12",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/mark_zuckerberg.jpg"
+      },
+      {
+        "id": 13,
+        "author": "Admin Lester",
+        "content": "HELLO MR ZUCKERBERG SIR DO YOU HAVE ANY JOB OPENINGS FOR SENIOR DISCORD MODS AT META",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-13",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 14,
+        "author": "Mark Zuckerberg",
+        "content": "Admin Lester, report to Horizon Worlds immediately for a mandatory virtual barbecue meeting.",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-14",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/mark_zuckerberg.jpg"
+      },
+      {
+        "id": 15,
+        "author": "Beluga",
+        "content": "look at this attachment",
+        "time": "Today at 3:17 PM",
+        "audioCues": [
+          {
+            "id": "cue-15",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "attachmentUrl": "attachments/zuck_ad_telemetry.jpg"
+      },
+      {
+        "id": 16,
+        "author": "Mark Zuckerberg",
+        "content": "Beluga, I will grant you unlimited virtual reality cheese if you legally assign your soul to the metaverse.",
+        "time": "Today at 3:17 PM",
+        "audioCues": [
+          {
+            "id": "cue-16",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/mark_zuckerberg.jpg"
+      },
+      {
+        "id": 17,
+        "author": "Beluga",
+        "content": "does the smart glasses have an x-ray filter to find where my mom hid the halloween candy",
+        "time": "Today at 3:17 PM",
+        "audioCues": [
+          {
+            "id": "cue-17",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      }
+    ],
+    "durationSeconds": 57.56666666666667,
+    "videoUrl": "https://youtube.com/watch?v=BtMK4urOgHk",
+    "publishAt": "2026-12-27T15:00:00.000Z"
   }
 ]

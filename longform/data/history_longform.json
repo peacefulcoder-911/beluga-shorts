@@ -2454,5 +2454,36 @@
     "durationSeconds": 136.4,
     "videoUrl": "https://youtube.com/watch?v=cTBn0WbD_4A",
     "videoFile": "longform_1798308963800.mp4"
+  },
+  {
+    "date": "2026-12-27T02:50:51.282Z",
+    "title": "When A 3 AM Alien Broadcast Took Over Our Discord Server 👽 (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga discovers a creepy hidden voice channel broadcasting alien static at exactly 3:00 AM.",
+      "centralSituation": "The server crew jumps into an emergency voice call to investigate the paranormal transmission.",
+      "conflict": "An extraterrestrial entity hijacks the server permissions and demands a tribute of digital cat treats.",
+      "climax": "Elon Musk enters the server to inspect the alien spacecraft signal and reconfigures the quantum mainframe.",
+      "payoff": "The alien entity is defeated by Elon's futuristic meme firewall, leaving Beluga confused."
+    },
+    "scenes": 4,
+    "totalMessages": 58,
+    "thumbnail": {
+      "author": "MrBeast",
+      "authorColor": "#00d2d3",
+      "authorAvatar": "characters/mrbeast.jpg",
+      "authorTime": "Today at 3:00 AM",
+      "authorMessage": "I spent $1,000,000 to buy this alien voice channel!",
+      "belugaTime": "Today at 3:01 AM",
+      "belugaMessage": "it's speaking in dial-up noises"
+    },
+    "durationSeconds": 152.1
+  },
+  {
+    "date": "2026-12-27T02:54:48.604Z",
+    "title": "When A 3 AM Alien Broadcast Took Over Our Discord Server 👽 (Full Episode)",
+    "videoId": "o6SaQRcZIV4",
+    "videoUrl": "https://youtube.com/watch?v=o6SaQRcZIV4",
+    "publishAt": "2026-12-27T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
