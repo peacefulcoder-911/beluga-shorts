@@ -2485,5 +2485,22 @@
     "videoUrl": "https://youtube.com/watch?v=o6SaQRcZIV4",
     "publishAt": "2026-12-27T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-27T18:33:59.365Z",
+    "title": "The Leaning Tower of Pisa Was Actually a Giant Slide... 🏗️ (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga discovers a hidden 14th-century architectural blueprint in #general.",
+      "centralSituation": "The server joins a voice call to analyze the structural physics of historical monuments.",
+      "conflict": "Admin tries to issue a server-wide ban for historical copyright infringement.",
+      "climax": "Elon Musk enters the server and announces plans to convert Pisa into an extreme theme park slide.",
+      "payoff": "Pablo admits he built the tower out of old cardboard boxes in 2019."
+    },
+    "scenes": 4,
+    "totalMessages": 45,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1798396432743.jpg",
+    "durationSeconds": 117,
+    "videoUrl": "https://youtube.com/watch?v=iITHi-hnU2c",
+    "videoFile": "longform_1798396439366.mp4"
   }
 ]
