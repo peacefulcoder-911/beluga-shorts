@@ -2502,5 +2502,36 @@
     "durationSeconds": 117,
     "videoUrl": "https://youtube.com/watch?v=iITHi-hnU2c",
     "videoFile": "longform_1798396439366.mp4"
+  },
+  {
+    "date": "2026-12-28T03:10:32.012Z",
+    "title": "The $1,000,000 Galactic Space Parking Ticket 🚀 (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga parks a mysterious glowing spaceship right on top of MrBeast's giant golden play button in #general.",
+      "centralSituation": "MrBeast initiates a formal Discord tribunal court trial for a $1,000,000 reward to settle the intergalactic parking violation.",
+      "conflict": "Pablo confesses to stealing the spaceship keys, while Hecker claims the spacecraft is actually a legendary smart toaster.",
+      "climax": "The emergency voice call erupts into absolute chaos as the spaceship autopilot engages and initiates countdown to launch.",
+      "payoff": "The server launches into deep orbit, and MrBeast declares the entire tribunal a tie, awarding the prize to a random pet rock."
+    },
+    "scenes": 4,
+    "totalMessages": 70,
+    "thumbnail": {
+      "author": "MrBeast",
+      "authorColor": "#00d2d3",
+      "authorAvatar": "characters/mrbeast.jpg",
+      "authorTime": "Today at 4:18 PM",
+      "authorMessage": "Whoever wins this court trial gets ONE MILLION DOLLARS.",
+      "belugaTime": "Today at 4:18 PM",
+      "belugaMessage": "i only parked for five minutes"
+    },
+    "durationSeconds": 187.1
+  },
+  {
+    "date": "2026-12-28T03:14:45.802Z",
+    "title": "The $1,000,000 Galactic Space Parking Ticket 🚀 (Full Episode)",
+    "videoId": "p1vNZJL72zo",
+    "videoUrl": "https://youtube.com/watch?v=p1vNZJL72zo",
+    "publishAt": "2026-12-28T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
