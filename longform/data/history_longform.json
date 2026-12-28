@@ -2533,5 +2533,22 @@
     "videoUrl": "https://youtube.com/watch?v=p1vNZJL72zo",
     "publishAt": "2026-12-28T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-28T23:28:30.279Z",
+    "title": "When A 3 AM Paradox Entity Hacked Our Discord Server... ⏳ (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga discovers a mysterious timestamp in #general reading year 3024.",
+      "centralSituation": "The server begins receiving automated chat logs from the future detailing an impending server deletion.",
+      "conflict": "An unknown futuristic bot locks the admin channel and demands absolute ownership of all meme permissions.",
+      "climax": "Hecker attempts a quantum IP trace while Elon Musk drops in to declare the server's time coordinates as property of SpaceX.",
+      "payoff": "Pablo eats the time server's motherboard, instantly resetting the timeline back to normal."
+    },
+    "scenes": 4,
+    "totalMessages": 70,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1798500505908.jpg",
+    "durationSeconds": 168.9,
+    "videoUrl": "https://youtube.com/watch?v=fLOXC_q4wkQ",
+    "videoFile": "longform_1798500510280.mp4"
   }
 ]
