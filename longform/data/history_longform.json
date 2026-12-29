@@ -2581,5 +2581,22 @@
     "videoUrl": "https://youtube.com/watch?v=37DH_cLUtS0",
     "publishAt": "2026-12-29T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-29T20:55:45.016Z",
+    "title": "The $1,000,000 Discord Tribunal Trial of Pablo ⚖️ (Full Episode)",
+    "storyOutline": {
+      "hook": "MrBeast announces a $1,000,000 reward for the ultimate Discord courtroom verdict.",
+      "centralSituation": "Pablo is put on trial for stealing the server's entire inventory of animated banana emojis.",
+      "conflict": "The courtroom erupts into chaos as Hecker uses quantum hacking to defend Pablo while Admin demands an instant permanent ban.",
+      "climax": "Elon Musk joins the channel to declare the emojis proprietary space assets before MrBeast awards the cash to a random cat.",
+      "payoff": "Beluga accidentally deletes the courtroom channel while looking for a snack."
+    },
+    "scenes": 4,
+    "totalMessages": 33,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1798577741678.jpg",
+    "durationSeconds": 86.9,
+    "videoUrl": "https://youtube.com/watch?v=3eMNIQJRQvg",
+    "videoFile": "longform_1798577745017.mp4"
   }
 ]
