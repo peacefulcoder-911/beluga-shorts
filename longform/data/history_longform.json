@@ -2629,5 +2629,22 @@
     "videoUrl": "https://youtube.com/watch?v=kRvK0j4LibI",
     "publishAt": "2026-12-30T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2026-12-30T20:22:45.663Z",
+    "title": "The $500,000 100-Hour Extreme Discord Silence Challenge 🤫 (Full Episode)",
+    "storyOutline": {
+      "hook": "MrBeast drops into the server offering $500,000 if anyone can last 100 hours of absolute silence.",
+      "centralSituation": "The server enters a high-stakes stealth lockdown while MrBeast monitors every keystroke with federal surveillance.",
+      "conflict": "Beluga takes the challenge literally and types in all caps immediately, triggering a server-wide panic.",
+      "climax": "Hecker tries to firewall the chat logs while MrBeast counts down the penalty timer with laser precision.",
+      "payoff": "MrBeast disqualifies everyone because Beluga sent a GIF of a potato instead of a word."
+    },
+    "scenes": 4,
+    "totalMessages": 56,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1798662161133.jpg",
+    "durationSeconds": 153.8,
+    "videoUrl": "https://youtube.com/watch?v=hQTQBOg-8rI",
+    "videoFile": "longform_1798662165664.mp4"
   }
 ]
