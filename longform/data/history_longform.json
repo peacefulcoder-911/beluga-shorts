@@ -2646,5 +2646,36 @@
     "durationSeconds": 153.8,
     "videoUrl": "https://youtube.com/watch?v=hQTQBOg-8rI",
     "videoFile": "longform_1798662165664.mp4"
+  },
+  {
+    "date": "2026-12-31T03:54:57.169Z",
+    "title": "The Mona Lisa Secret Beluga Discovered... 🖼️ (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga inspects the Mona Lisa and finds a hidden Discord QR code painted behind her smile.",
+      "centralSituation": "The server investigates the historical art piece, uncovering bizarre Renaissance Easter eggs.",
+      "conflict": "Admin declares the server an illegal art gallery, threatening permanent bans if the painting isn't deleted.",
+      "climax": "Elon Musk enters the voice call to buy the Mona Lisa as an NFT for $8.",
+      "payoff": "The painting blinks, changes its status to 'AFK', and turns into a giant dancing cat emoji."
+    },
+    "scenes": 4,
+    "totalMessages": 47,
+    "thumbnail": {
+      "author": "MrBeast",
+      "authorColor": "#00d2d3",
+      "authorAvatar": "characters/mrbeast.jpg",
+      "authorTime": "Today at 4:18 PM",
+      "authorMessage": "I BOUGHT THE MONA LISA FOR 50 MILLION DOLLARS",
+      "belugaTime": "Today at 4:18 PM",
+      "belugaMessage": "i think she is typing..."
+    },
+    "durationSeconds": 121.3
+  },
+  {
+    "date": "2026-12-31T03:58:05.662Z",
+    "title": "The Mona Lisa Secret Beluga Discovered... 🖼️ (Full Episode)",
+    "videoId": "NzSVBkaM_LQ",
+    "videoUrl": "https://youtube.com/watch?v=NzSVBkaM_LQ",
+    "publishAt": "2026-12-31T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
