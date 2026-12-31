@@ -142008,5 +142008,354 @@
     "durationSeconds": 46.3,
     "videoUrl": "https://youtube.com/watch?v=gzJBMmCPpe8",
     "publishAt": "2026-12-31T15:00:00.000Z"
+  },
+  {
+    "date": "2026-12-31T15:34:19.019Z",
+    "title": "Elon Musk Bought Discord For $44 Billion (Part 59) 💀",
+    "archetype": "trending_tech_ai",
+    "trendingTopic": "elon_musk_buys_discord",
+    "category": "tech_ai",
+    "headline": "Elon Musk Announces $44B Hostile Discord Takeover",
+    "hookHeadline": "ELON MUSK JUST BOUGHT DISCORD AND FIRED ALL MODS 💀",
+    "storyOutline": {
+      "hook": "Elon Musk buys Discord overnight, renames it 'Y', and charges $8/month just to send cat memes in general chat.",
+      "centralSituation": "Elon Musk buys Discord overnight, renames it 'Y', and charges $8/month just to send cat memes in general chat.",
+      "characterMotivations": {
+        "Beluga": "Wants to test the trending subscription feature",
+        "Skittle": "Warns everyone about the insane paywalling"
+      },
+      "conflict": "The trending event spiraled completely out of hand",
+      "escalationStages": [
+        "Admin Lester gets fired by an automated tweet while bragging about his moderator powers.",
+        "Hecker tries to bypass the paywall, but Elon links Hecker's Tesla directly to the Discord banned list.",
+        "Skittle gets charged $16 because he typed two capital letters in a row."
+      ],
+      "climax": "Elon launches the Discord physical server rack to Mars aboard a Falcon 9 rocket.",
+      "payoff": "Beluga asks if dogecoin can be used to purchase a single emoji reaction."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "ELON MUSK JUST BOUGHT DISCORD AND FIRED ALL MODS 💀",
+      "hookThumbnailUrl": "trending/trending_elon_discord.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "Elon Musk",
+    "attachment": "attachments/discord_rebrand_y.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Admin",
+        "content": "ATTENTION CITIZENS. As lead moderator of this server, my supreme authority is absolute and unbreakable.",
+        "time": "Today at 4:00 PM",
+        "audioCues": [
+          {
+            "id": "cue-1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_elon_discord.jpg",
+        "hookHeadline": "ELON MUSK JUST BOUGHT DISCORD AND FIRED ALL MODS 💀"
+      },
+      {
+        "id": 2,
+        "author": "Beluga",
+        "content": "why is the server icon a giant letter y",
+        "time": "Today at 4:01 PM",
+        "audioCues": [
+          {
+            "id": "cue-2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "Skittle",
+        "content": "Wait. Check the owner list right now.",
+        "time": "Today at 4:01 PM",
+        "audioCues": [
+          {
+            "id": "cue-3",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 4,
+        "author": "Admin",
+        "content": "NOBODY CAN REPLACE ME I HAVE 500 BADGES--",
+        "time": "Today at 4:02 PM",
+        "audioCues": [
+          {
+            "id": "cue-4",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 5,
+        "author": "Elon Musk",
+        "content": "@Admin has been permanently fired via automated tweet. Concerning.",
+        "time": "Today at 4:02 PM",
+        "audioCues": [
+          {
+            "id": "cue-5",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 18,
+        "systemAlert": "MODERATOR PRIVILEGES REVOKED BY CEO",
+        "avatarUrl": "characters/elon_musk.jpg"
+      },
+      {
+        "id": 6,
+        "author": "Beluga",
+        "content": "oh he is actually here",
+        "time": "Today at 4:02 PM",
+        "audioCues": [
+          {
+            "id": "cue-6",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 7,
+        "author": "Hecker",
+        "content": "routing a quantum bypass through the API gateway. watch this.",
+        "time": "Today at 4:03 PM",
+        "audioCues": [
+          {
+            "id": "cue-7",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 8,
+        "author": "Elon Musk",
+        "content": "Looking into this. Your Tesla is now locked in autopilot heading to Death Valley.",
+        "time": "Today at 4:03 PM",
+        "audioCues": [
+          {
+            "id": "cue-8",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/elon_musk.jpg"
+      },
+      {
+        "id": 9,
+        "author": "Hecker",
+        "content": "WAIT MY CAR JUST TURNED ON BY ITSELF",
+        "time": "Today at 4:03 PM",
+        "audioCues": [
+          {
+            "id": "cue-9",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "VEHICLE REMOTE OVERRIDE ENGAGED"
+      },
+      {
+        "id": 10,
+        "author": "Skittle",
+        "content": "HECKER STOP TRYING TO HACK ELON",
+        "time": "Today at 4:04 PM",
+        "audioCues": [
+          {
+            "id": "cue-10",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 11,
+        "author": "Elon Musk",
+        "content": "Fate loves irony. You typed two capital letters, Skittle. That's a premium enterprise charge.",
+        "time": "Today at 4:04 PM",
+        "audioCues": [
+          {
+            "id": "cue-11",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/elon_musk.jpg"
+      },
+      {
+        "id": 12,
+        "author": "Skittle",
+        "content": "BRO WHAT I JUST GOT BILLED $16 FOR GRAMMAR",
+        "time": "Today at 4:04 PM",
+        "audioCues": [
+          {
+            "id": "cue-12",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 13,
+        "author": "Beluga",
+        "content": "can i still post cat pictures for free",
+        "time": "Today at 4:05 PM",
+        "audioCues": [
+          {
+            "id": "cue-13",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 14,
+        "author": "Elon Musk",
+        "content": "Negative. Eight dollars per meme pixel. Here is your invoice.",
+        "time": "Today at 4:05 PM",
+        "audioCues": [
+          {
+            "id": "cue-14",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/elon_musk.jpg"
+      },
+      {
+        "id": 15,
+        "author": "Beluga",
+        "content": "i am looking at the invoice right now",
+        "time": "Today at 4:06 PM",
+        "audioCues": [
+          {
+            "id": "cue-15",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "attachmentUrl": "attachments/discord_rebrand_y.jpg"
+      },
+      {
+        "id": 16,
+        "author": "Skittle",
+        "content": "THE ENTIRE DISCORD SERVER RACK IS BEING LOADED ONTO A ROCKET",
+        "time": "Today at 4:06 PM",
+        "audioCues": [
+          {
+            "id": "cue-16",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "FALCON 9 LAUNCH SEQUENCE INITIATED"
+      },
+      {
+        "id": 17,
+        "author": "Hecker",
+        "content": "MY PING IS 40000 MILLISECONDS WE ARE GOING TO MARS",
+        "time": "Today at 4:06 PM",
+        "audioCues": [
+          {
+            "id": "cue-17",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "ORBITAL TRANSFER IN PROGRESS"
+      },
+      {
+        "id": 18,
+        "author": "Elon Musk",
+        "content": "Mars needs memes. Optimizing latency to Olympus Mons.",
+        "time": "Today at 4:07 PM",
+        "audioCues": [
+          {
+            "id": "cue-18",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/elon_musk.jpg"
+      },
+      {
+        "id": 19,
+        "author": "Beluga",
+        "content": "can i pay for a single emoji reaction using dogecoin",
+        "time": "Today at 4:07 PM",
+        "audioCues": [
+          {
+            "id": "cue-19",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": ""
+      }
+    ],
+    "durationSeconds": 57.666666666666664,
+    "videoUrl": "https://youtube.com/watch?v=nFD1SEwritQ"
   }
 ]
