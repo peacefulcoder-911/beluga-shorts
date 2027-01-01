@@ -2725,5 +2725,22 @@
     "videoUrl": "https://youtube.com/watch?v=y9x3eXiIFrE",
     "publishAt": "2027-01-01T13:30:00.000Z",
     "privacy": "scheduled"
+  },
+  {
+    "date": "2027-01-01T20:58:44.001Z",
+    "title": "The Statue of Liberty Secret Map Scandal... 🗽 (Full Episode)",
+    "storyOutline": {
+      "hook": "Beluga unearths a forbidden blueprint hidden beneath the Statue of Liberty.",
+      "centralSituation": "The Discord server joins an emergency voice call to analyze the structural physics of the historical monument.",
+      "conflict": "Federal authorities and Elon Musk arrive to claim the giant copper robot before it activates.",
+      "climax": "Pablo accidentally pulls the ignition lever, causing the Statue of Liberty to step out of New York Harbor.",
+      "payoff": "Elon Musk buys the entire monument for eight dollars and launches it into low-Earth orbit."
+    },
+    "scenes": 4,
+    "totalMessages": 42,
+    "thumbnail": "/home/runner/work/beluga-shorts/beluga-shorts/out/thumbnail_mrbeast_1798837119798.jpg",
+    "durationSeconds": 111.8,
+    "videoUrl": "https://youtube.com/watch?v=cbtZPTwVbC8",
+    "videoFile": "longform_1798837124003.mp4"
   }
 ]
