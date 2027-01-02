@@ -2742,5 +2742,36 @@
     "durationSeconds": 111.8,
     "videoUrl": "https://youtube.com/watch?v=cbtZPTwVbC8",
     "videoFile": "longform_1798837124003.mp4"
+  },
+  {
+    "date": "2027-01-02T03:44:16.894Z",
+    "title": "The $1,000,000 Discord Tribunal Trial of Pablo ⚖️ (Full Episode)",
+    "storyOutline": {
+      "hook": "MrBeast enters the server offering $1,000,000 to whoever wins the ultimate Discord tribunal court trial.",
+      "centralSituation": "Pablo is put on trial for an absurd server offense involving extreme digital vandalism.",
+      "conflict": "The gang splits into prosecution and defense while Admin threatens immediate bans.",
+      "climax": "Hecker hacks the courtroom database to reveal shocking photographic evidence of the crime.",
+      "payoff": "Elon Musk arrives to buy the courtroom and turns it into a subscription service."
+    },
+    "scenes": 4,
+    "totalMessages": 62,
+    "thumbnail": {
+      "author": "MrBeast",
+      "authorColor": "#ff4757",
+      "authorAvatar": "characters/mrbeast.jpg",
+      "authorTime": "Today at 3:14 PM",
+      "authorMessage": "I AM GIVING $1,000,000 TO THE WINNER OF THIS COURT TRIAL!",
+      "belugaTime": "Today at 3:14 PM",
+      "belugaMessage": "can i buy one chicken nugget with that"
+    },
+    "durationSeconds": 154.5
+  },
+  {
+    "date": "2027-01-02T03:48:16.782Z",
+    "title": "The $1,000,000 Discord Tribunal Trial of Pablo ⚖️ (Full Episode)",
+    "videoId": "NiG44Oxsqi0",
+    "videoUrl": "https://youtube.com/watch?v=NiG44Oxsqi0",
+    "publishAt": "2027-01-02T13:30:00.000Z",
+    "privacy": "scheduled"
   }
 ]
