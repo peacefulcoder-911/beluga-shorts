@@ -144648,5 +144648,290 @@
     ],
     "durationSeconds": 47.7,
     "videoUrl": "https://youtube.com/watch?v=pOmosxLzRGc"
+  },
+  {
+    "date": "2027-01-02T01:23:36.652Z",
+    "title": "Elon Musk Bought Discord For $44 Billion (Part 16) 💀",
+    "archetype": "tech_ai",
+    "trendingTopic": "elon_musk_buys_discord",
+    "category": "tech_ai",
+    "headline": "Elon Musk Announces $44B Hostile Discord Takeover",
+    "hookHeadline": "ELON MUSK JUST BOUGHT DISCORD AND FIRED ALL MODS 💀",
+    "storyOutline": {
+      "hook": "Elon Musk buys Discord overnight, renames it 'Y', and charges $8/month just to send cat memes in general chat.",
+      "centralSituation": "The server undergoes a hostile corporate takeover by the world's richest tech billionaire.",
+      "characterMotivations": {
+        "Beluga": "Wants to know if he can still post free cat GIFs",
+        "Skittle": "Panics as server rules and prices skyrocket"
+      },
+      "conflict": "Absolute corporate chaos inside the chat",
+      "escalationStages": [
+        "Admin Lester gets fired by an automated tweet while bragging about his moderator powers.",
+        "Hecker tries to bypass the paywall, but Elon links Hecker's Tesla directly to the Discord banned list.",
+        "Skittle gets charged $16 because he typed two capital letters in a row."
+      ],
+      "climax": "Elon launches the Discord physical server rack to Mars aboard a Falcon 9 rocket.",
+      "payoff": "Beluga asks if dogecoin can be used to purchase a single emoji reaction."
+    },
+    "hookCard": {
+      "shouldShowHookCard": true,
+      "headline": "ELON MUSK JUST BOUGHT DISCORD AND FIRED ALL MODS 💀",
+      "hookThumbnailUrl": "trending/trending_elon_discord.jpg",
+      "hookType": "image"
+    },
+    "guestCharacter": "Elon Musk",
+    "attachment": "attachments/discord_rebrand_y.jpg",
+    "messages": [
+      {
+        "id": 1,
+        "author": "Admin Lester",
+        "content": "BOW DOWN PEASANTS. I HAVE THE ULTIMATE MOD BAN HAMMER AND NOBODY CAN TOUCH ME",
+        "time": "Today at 3:12 PM",
+        "audioCues": [
+          {
+            "id": "cue-1",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "hookThumbnailUrl": "trending/trending_elon_discord.jpg",
+        "hookHeadline": "ELON MUSK JUST BOUGHT DISCORD AND FIRED ALL MODS 💀"
+      },
+      {
+        "id": 2,
+        "author": "Beluga",
+        "content": "why is the app icon a single giant letter y",
+        "time": "Today at 3:12 PM",
+        "audioCues": [
+          {
+            "id": "cue-2",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 3,
+        "author": "Skittle",
+        "content": "Wait. Look at the server ownership badge right now",
+        "time": "Today at 3:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-3",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 4,
+        "author": "Admin Lester",
+        "content": "WHAT. MY MOD ROLE JUST VANISHED?? WHO DID THIS",
+        "time": "Today at 3:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-4",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 5,
+        "author": "Elon Musk",
+        "content": "Concerning.",
+        "time": "Today at 3:13 PM",
+        "audioCues": [
+          {
+            "id": "cue-5",
+            "type": "discord_join"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 15,
+        "systemAlert": "",
+        "avatarUrl": "characters/elon_musk.jpg"
+      },
+      {
+        "id": 6,
+        "author": "Beluga",
+        "content": "who are you why do you have a rocket ship profile picture",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-6",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 7,
+        "author": "Elon Musk",
+        "content": "I bought this digital chat room for forty four billion dollars. Free speech includes posting cat memes, but it costs eight dollars.",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-7",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/elon_musk.jpg"
+      },
+      {
+        "id": 8,
+        "author": "Hecker",
+        "content": "bypassing the paywall with a quantum proxy tunnel right now. easy.",
+        "time": "Today at 3:14 PM",
+        "audioCues": [
+          {
+            "id": "cue-8",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 9,
+        "author": "Elon Musk",
+        "content": "Looking into this. Your Tesla is now permanently locked in reverse on the highway.",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-9",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 20,
+        "systemAlert": "",
+        "avatarUrl": "characters/elon_musk.jpg"
+      },
+      {
+        "id": 10,
+        "author": "Hecker",
+        "content": "WAIT NO MY BRAKES ARE GONE",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-10",
+            "type": "cyber_alarm"
+          }
+        ],
+        "screenShake": true,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "TESLA AUTOPILOT OVERRIDDEN BY CORP"
+      },
+      {
+        "id": 11,
+        "author": "Skittle",
+        "content": "BRO WHAT IS HAPPENING TO THIS SERVER",
+        "time": "Today at 3:15 PM",
+        "audioCues": [
+          {
+            "id": "cue-11",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 12,
+        "author": "Elon Musk",
+        "content": "Using two capital letters in a sentence is an unauthorized premium broadcast. That will be sixteen dollars.",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-12",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/elon_musk.jpg"
+      },
+      {
+        "id": 13,
+        "author": "Skittle",
+        "content": "I AM NOT PAYING SIXTEEN DOLLARS TO TYPE CAPITAL LETTERS",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-13",
+            "type": "notification"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": ""
+      },
+      {
+        "id": 14,
+        "author": "Elon Musk",
+        "content": "Fate loves irony. Server racks are now being loaded onto the Falcon Heavy for Mars delivery.",
+        "time": "Today at 3:16 PM",
+        "audioCues": [
+          {
+            "id": "cue-14",
+            "type": "horror_hit"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": false,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "avatarUrl": "characters/elon_musk.jpg"
+      },
+      {
+        "id": 15,
+        "author": "Beluga",
+        "content": "can i use dogecoin to purchase a single emoji reaction",
+        "time": "Today at 3:17 PM",
+        "audioCues": [
+          {
+            "id": "cue-15",
+            "type": "twist_boom"
+          }
+        ],
+        "screenShake": false,
+        "punchZoom": true,
+        "typingFrames": 0,
+        "systemAlert": "",
+        "attachmentUrl": "attachments/discord_rebrand_y.jpg"
+      }
+    ],
+    "durationSeconds": 50.8,
+    "videoUrl": "https://youtube.com/watch?v=8KQSbMlf7Vg"
   }
 ]
